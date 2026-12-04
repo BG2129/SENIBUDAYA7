@@ -1,0 +1,1704 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sinau Seni Budaya — Persiapan ASAS Gasal Kelas VII TP 2026/2027</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Fredoka (artistik ramah) & Plus Jakarta Sans (keterbacaan tinggi) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            display: ['"Fredoka"', 'sans-serif'],
+          },
+          colors: {
+            canvas: '#FFFDF9',
+            rupa: {
+              light: '#FFF7ED',
+              soft: '#FFEDD5',
+              main: '#F97316',
+              accent: '#F59E0B',
+              dark: '#C2410C',
+            },
+            musik: {
+              light: '#F0F9FF',
+              soft: '#E0F2FE',
+              main: '#0284C7',
+              accent: '#06B6D4',
+              dark: '#0369A1',
+            },
+            tari: {
+              light: '#FDF2F8',
+              soft: '#FCE7F3',
+              main: '#EC4899',
+              accent: '#8B5CF6',
+              dark: '#BE185D',
+            },
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Pola Batik Kawung Lembut pada Latar Belakang */
+    body {
+      background-color: #FFFDF9;
+      background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23f59e0b' stroke-opacity='0.08' stroke-width='1.2'%3E%3Ccircle cx='40' cy='40' r='18'/%3E%3Cellipse cx='40' cy='22' rx='6' ry='14'/%3E%3Cellipse cx='40' cy='58' rx='6' ry='14'/%3E%3Cellipse cx='22' cy='40' rx='14' ry='6'/%3E%3Cellipse cx='58' cy='40' rx='14' ry='6'/%3E%3Ccircle cx='40' cy='40' r='3' fill='%23ec4899' fill-opacity='0.08'/%3E%3C/g%3E%3C/svg%3E");
+      color: #1E293B;
+      scroll-behavior: smooth;
+    }
+
+    /* Animasi mengambang halus untuk ornamen dekoratif */
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-6px) rotate(3deg); }
+    }
+    .animate-float {
+      animation: floatSlow 5s ease-in-out infinite;
+    }
+    .animate-float-delay {
+      animation: floatSlow 6s ease-in-out 1.5s infinite;
+    }
+
+    /* Styling Pianika Keys */
+    .piano-key {
+      transition: transform 0.08s ease, background-color 0.1s ease, box-shadow 0.1s ease;
+      user-select: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .piano-key:active, .piano-key.active-key {
+      transform: translateY(4px);
+      background-color: #BAE6FD !important;
+      box-shadow: 0 2px 0 #0284C7 !important;
+    }
+
+    /* Custom Scrollbar halus */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FFFDF9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #CBD5E1;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94A3B8;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-amber-200 selection:text-slate-900">
+
+  <!-- Dekorasi Pita Pelangi Artistik di Paling Atas -->
+  <div class="h-2 w-full bg-gradient-to-r from-rupa-main via-musik-main to-tari-main"></div>
+
+  <!-- HEADER UTAMA -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-amber-100 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+        <!-- Brand & Judul -->
+        <div class="flex items-start sm:items-center gap-3">
+          <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-rupa-main via-tari-main to-musik-main p-0.5 shadow-md shrink-0">
+            <div class="w-full h-full bg-white rounded-[14px] flex items-center justify-center">
+              <!-- Ikon SVG Palet & Nada -->
+              <svg class="w-6 h-6 text-rupa-main" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10c1.38 0 2.5-1.12 2.5-2.5 0-.61-.23-1.2-.64-1.67-.08-.1-.13-.21-.13-.33 0-.28.22-.5.5-.5H16c3.31 0 6-2.69 6-6 0-4.96-4.49-9-10-9z"/>
+                <circle cx="7.5" cy="10.5" r="1.2" fill="#F97316"/>
+                <circle cx="10.5" cy="7.5" r="1.2" fill="#0284C7"/>
+                <circle cx="14.5" cy="7.5" r="1.2" fill="#EC4899"/>
+                <circle cx="16.5" cy="11.5" r="1.2" fill="#8B5CF6"/>
+              </svg>
+            </div>
+          </div>
+          <div>
+            <div class="flex flex-wrap items-center gap-2">
+              <h1 class="font-display text-lg sm:text-xl font-bold text-slate-900 tracking-tight">
+                Sinau Seni Budaya — Persiapan ASAS Gasal Kelas VII TP 2026/2027
+              </h1>
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-amber-100 text-amber-800 border border-amber-200">
+                MGMP Kab. Klaten
+              </span>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-600 mt-0.5">
+              Rangkuman Lengkap &amp; Simulasi Soal Prediksi (Seni Rupa, Seni Musik, Seni Tari)
+            </p>
+          </div>
+        </div>
+
+        <!-- Tombol Dukungan Kreator (Kecil & Rapi) -->
+        <div class="flex items-center justify-between md:justify-end gap-2">
+          <span class="text-xs text-slate-500 hidden sm:inline">Semangat ujiannya!</span>
+          <a href="https://sociabuzz.com/nipp21" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-bold text-white bg-gradient-to-r from-amber-500 to-pink-500 hover:from-amber-600 hover:to-pink-600 shadow-sm hover:shadow transition-all transform hover:-translate-y-0.5">
+            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+            </svg>
+            <span>Dukung Kreator</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- NAVIGASI TAB UTAMA -->
+      <nav class="mt-3 pt-2.5 border-t border-slate-100 flex flex-wrap gap-2" aria-label="Navigasi Utama">
+        <button onclick="switchMainTab('rangkuman')" id="tab-btn-rangkuman"
+          class="main-tab-btn flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-sm font-bold transition-all bg-slate-900 text-white shadow-sm">
+          <span>1. Rangkuman Materi</span>
+        </button>
+        <button onclick="switchMainTab('studio')" id="tab-btn-studio"
+          class="main-tab-btn flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-sm font-bold transition-all bg-white text-slate-700 hover:bg-amber-50 border border-slate-200">
+          <span>2. Studio Interaktif</span>
+        </button>
+        <button onclick="switchMainTab('latihan')" id="tab-btn-latihan"
+          class="main-tab-btn flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-sm font-bold transition-all bg-white text-slate-700 hover:bg-pink-50 border border-slate-200">
+          <span>3. Latihan Soal Prediksi (40 Soal)</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO BANNER ARTISTIK RINGKAS -->
+  <section class="relative overflow-hidden border-b border-amber-100 bg-gradient-to-r from-orange-50/80 via-sky-50/70 to-pink-50/80">
+    <!-- Ornamen SVG Dekoratif Latar -->
+    <svg class="hidden lg:block absolute left-6 top-3 w-16 h-16 text-rupa-main/20 animate-float pointer-events-none" viewBox="0 0 64 64" fill="currentColor">
+      <path d="M32 6C17.6 6 6 17.6 6 32s11.6 26 26 26c3.6 0 6.5-2.9 6.5-6.5 0-1.6-.6-3.1-1.7-4.3-.2-.3-.3-.5-.3-.9 0-.7.6-1.3 1.3-1.3h4.6c8.6 0 15.6-7 15.6-15.6C58 16.5 46.3 6 32 6z"/>
+    </svg>
+    <svg class="hidden lg:block absolute right-10 bottom-2 w-16 h-16 text-musik-main/20 animate-float-delay pointer-events-none" viewBox="0 0 64 64" fill="currentColor">
+      <path d="M44 10v28.2c-1.8-1.4-4.2-2.2-6.8-2.2-5.5 0-10 3.6-10 8s4.5 8 10 8 10-3.6 10-8V22h10V10H44z"/>
+    </svg>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <div class="flex flex-wrap items-center gap-2 text-xs sm:text-sm font-semibold">
+        <span class="px-3 py-1 rounded-full bg-white text-rupa-dark border border-rupa-soft shadow-2xs">🎨 Seni Rupa (14 Soal)</span>
+        <span class="px-3 py-1 rounded-full bg-white text-musik-dark border border-musik-soft shadow-2xs">🎵 Seni Musik (13 Soal)</span>
+        <span class="px-3 py-1 rounded-full bg-white text-tari-dark border border-tari-soft shadow-2xs">💃 Seni Tari (13 Soal)</span>
+      </div>
+      <p class="text-xs text-slate-600 text-center sm:text-right">
+        Alokasi Waktu ASAS: <strong>90 Menit</strong> • Bentuk: <strong>25 PG, 10 Menjodohkan, 5 Uraian</strong>
+      </p>
+    </div>
+  </section>
+
+  <!-- KONTEN UTAMA -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6">
+
+    <!-- ===================================================================== -->
+    <!-- TAB 1: RANGKUMAN MATERI LENGKAP                                       -->
+    <!-- ===================================================================== -->
+    <div id="view-rangkuman" class="space-y-6">
+      <!-- Bar Filter Cabang Seni & Pencarian Cepat -->
+      <div class="bg-white p-4 rounded-2xl border border-slate-200/80 shadow-sm flex flex-col md:flex-row gap-3 items-stretch md:items-center justify-between">
+        <div class="flex flex-wrap gap-2" role="group" aria-label="Filter Bidang Seni">
+          <button onclick="filterMateri('all')" data-filter="all" class="filter-materi-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-800 text-white transition">
+            Semua Bab (3)
+          </button>
+          <button onclick="filterMateri('rupa')" data-filter="rupa" class="filter-materi-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-rupa-light text-rupa-dark border border-rupa-soft hover:bg-rupa-soft transition">
+            🎨 Bab 1: Seni Rupa
+          </button>
+          <button onclick="filterMateri('musik')" data-filter="musik" class="filter-materi-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-musik-light text-musik-dark border border-musik-soft hover:bg-musik-soft transition">
+            🎵 Bab 2: Seni Musik
+          </button>
+          <button onclick="filterMateri('tari')" data-filter="tari" class="filter-materi-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-tari-light text-tari-dark border border-tari-soft hover:bg-tari-soft transition">
+            💃 Bab 3: Seni Tari
+          </button>
+        </div>
+
+        <div class="relative w-full md:w-72">
+          <input type="text" id="searchMateriInput" oninput="searchMateri()" placeholder="Cari kata kunci (mis. Staccato, Ngruji)..."
+            class="w-full pl-9 pr-4 py-2 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-amber-400 focus:bg-white transition" />
+          <svg class="w-4 h-4 text-slate-400 absolute left-3 top-2.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- BAB 1: SENI RUPA -->
+      <section data-bab="rupa" class="materi-section bg-white rounded-3xl border-2 border-rupa-soft shadow-sm overflow-hidden">
+        <div class="bg-gradient-to-r from-rupa-main to-rupa-accent px-6 py-4 text-white flex items-center justify-between">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider bg-white/20 px-2.5 py-0.5 rounded-full">Kisi-kisi No. 1–8, 26–29, 36–37</span>
+            <h2 class="font-display text-xl sm:text-2xl font-bold mt-1">BAB 1: SENI RUPA — Menggambar &amp; Mendesain</h2>
+          </div>
+          <!-- Ornamen Palet -->
+          <svg class="w-10 h-10 text-white/80 shrink-0 hidden sm:block" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10c1.38 0 2.5-1.12 2.5-2.5 0-.61-.23-1.2-.64-1.67-.08-.1-.13-.21-.13-.33 0-.28.22-.5.5-.5H16c3.31 0 6-2.69 6-6 0-4.96-4.49-9-10-9z"/>
+          </svg>
+        </div>
+
+        <div class="p-6 space-y-6">
+          <!-- 1.1 Sejarah Seni Rupa -->
+          <div class="materi-card bg-rupa-light/60 rounded-2xl p-4 sm:p-5 border border-rupa-soft">
+            <h3 class="font-display text-lg font-bold text-rupa-dark flex items-center gap-2">
+              <span class="w-7 h-7 rounded-lg bg-rupa-main text-white text-sm flex items-center justify-center font-bold">1</span>
+              Hubungan Sejarah Seni Rupa dengan Menggambar
+            </h3>
+            <p class="text-sm text-slate-700 mt-2 leading-relaxed">
+              Kegiatan <strong>menggambar</strong> merupakan bahasa visual tertua manusia sebelum mengenal tulisan. Pada <strong>zaman prasejarah</strong> (masa berburu dan mengumpulkan makanan), manusia purba menggambar di dinding gua (seperti <em>Gua Leang-Leang</em> di Maros, Sulawesi Selatan dan <em>Gua Altamira</em> di Spanyol) menggunakan pewarna alami dari tanah liat, arang, dan kapur. Gambar cap tangan dan hewan buruan berfungsi sebagai simbol <strong>ritual spiritual, permohonan keselamatan, dan komunikasi</strong>. Seiring perkembangan zaman, media menggambar berevolusi dari dinding batu ke kulit kayu, kertas, kanvas, hingga perangkat gambar digital.
+            </p>
+          </div>
+
+          <!-- 1.2 Macam-macam Teknik Menggambar -->
+          <div class="materi-card">
+            <h3 class="font-display text-lg font-bold text-rupa-dark flex items-center gap-2 mb-3">
+              <span class="w-7 h-7 rounded-lg bg-rupa-main text-white text-sm flex items-center justify-center font-bold">2</span>
+              Macam-Macam Teknik Menggambar
+            </h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+              <div class="p-3.5 rounded-2xl bg-orange-50/70 border border-orange-200/80">
+                <h4 class="font-bold text-sm text-rupa-dark">1. Teknik Arsir</h4>
+                <p class="text-xs text-slate-600 mt-1">Menggoreskan garis-garis sejajar atau menyilang (<em>cross-hatching</em>) secara berulang untuk menciptakan kesan gelap-terang dan volume benda.</p>
+              </div>
+              <div class="p-3.5 rounded-2xl bg-amber-50/70 border border-amber-200/80">
+                <h4 class="font-bold text-sm text-amber-800">2. Teknik Dussel (Gosok)</h4>
+                <p class="text-xs text-slate-600 mt-1">Menggosokkan goresan pensil lunak atau krayon menggunakan jari, kapas, atau kertas gulung (<em>paper stump</em>) agar gradasi tampak halus.</p>
+              </div>
+              <div class="p-3.5 rounded-2xl bg-orange-50/70 border border-orange-200/80">
+                <h4 class="font-bold text-sm text-rupa-dark">3. Teknik Pointilis</h4>
+                <p class="text-xs text-slate-600 mt-1">Menyusun titik-titik kecil secara rapat (untuk area gelap) dan renggang (untuk area terang) hingga membentuk wujud objek.</p>
+              </div>
+              <div class="p-3.5 rounded-2xl bg-amber-50/70 border border-amber-200/80">
+                <h4 class="font-bold text-sm text-amber-800">4. Teknik Aquarel</h4>
+                <p class="text-xs text-slate-600 mt-1">Menyapu cat air dengan campuran air yang banyak sehingga menghasilkan warna tipis, lembut, dan transparan.</p>
+              </div>
+              <div class="p-3.5 rounded-2xl bg-amber-50/70 border border-amber-200/80">
+                <h4 class="font-bold text-sm text-amber-800">5. Teknik Blok (Siluet)</h4>
+                <p class="text-xs text-slate-600 mt-1">Menutup seluruh permukaan bidang objek gambar dengan satu warna pekat (umumnya hitam) sehingga tampak bayangannya saja.</p>
+              </div>
+              <div class="p-3.5 rounded-2xl bg-orange-50/70 border border-orange-200/80">
+                <h4 class="font-bold text-sm text-rupa-dark">6. Teknik Plakat</h4>
+                <p class="text-xs text-slate-600 mt-1">Menyapu cat dengan sapuan tebal dan kental (cat poster, cat akrilik, cat minyak) sehingga menutup latar belakang secara pekat.</p>
+              </div>
+              <div class="p-3.5 rounded-2xl bg-amber-50/70 border border-amber-200/80 sm:col-span-2">
+                <h4 class="font-bold text-sm text-amber-800">7. Teknik Linear</h4>
+                <p class="text-xs text-slate-600 mt-1">Menggambar objek dengan menonjolkan unsur garis (garis lurus, lengkung, patah-patah) sebagai pembentuk utama kontur dan karakter gambar.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 1.3 Pengertian & Manfaat Desain -->
+          <div class="materi-card bg-amber-50/60 rounded-2xl p-4 sm:p-5 border border-amber-200/80">
+            <h3 class="font-display text-lg font-bold text-amber-900 flex items-center gap-2">
+              <span class="w-7 h-7 rounded-lg bg-amber-500 text-white text-sm flex items-center justify-center font-bold">3</span>
+              Pengertian &amp; Manfaat Desain
+            </h3>
+            <p class="text-sm text-slate-700 mt-2">
+              <strong>Desain</strong> adalah proses perencanaan, perancangan pola, atau sketsa ide sebelum mewujudkan suatu benda/karya nyata.
+            </p>
+            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 mt-3 text-xs sm:text-sm text-slate-700">
+              <li class="flex items-start gap-2 bg-white p-2.5 rounded-xl border border-amber-100">
+                <span class="text-amber-500 font-bold">✓</span>
+                <span><strong>Nilai Estetika:</strong> Meningkatkan keindahan, komposisi visual, dan daya tarik produk.</span>
+              </li>
+              <li class="flex items-start gap-2 bg-white p-2.5 rounded-xl border border-amber-100">
+                <span class="text-amber-500 font-bold">✓</span>
+                <span><strong>Fungsi &amp; Ergonomi:</strong> Menjamin benda nyaman, aman, dan tepat guna saat dipakai manusia.</span>
+              </li>
+              <li class="flex items-start gap-2 bg-white p-2.5 rounded-xl border border-amber-100">
+                <span class="text-amber-500 font-bold">✓</span>
+                <span><strong>Efisiensi Bahan &amp; Biaya:</strong> Mengurangi risiko kesalahan produksi sehingga hemat waktu dan bahan.</span>
+              </li>
+              <li class="flex items-start gap-2 bg-white p-2.5 rounded-xl border border-amber-100">
+                <span class="text-amber-500 font-bold">✓</span>
+                <span><strong>Identitas Budaya &amp; Ekonomi:</strong> Memberi ciri khas kearifan lokal sekaligus meningkatkan nilai jual.</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- 1.4 Ragam Hias: Pola Organis vs Pola Geometris -->
+          <div class="materi-card">
+            <h3 class="font-display text-lg font-bold text-rupa-dark flex items-center gap-2 mb-3">
+              <span class="w-7 h-7 rounded-lg bg-rupa-main text-white text-sm flex items-center justify-center font-bold">4</span>
+              Ragam Hias: Pola Organis vs Pola Geometris &amp; Aplikasinya
+            </h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div class="p-4 rounded-2xl border-2 border-emerald-200 bg-emerald-50/40">
+                <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800">Pola Organis (Non-Geometris)</span>
+                <p class="text-xs sm:text-sm text-slate-700 mt-2">
+                  Pola ragam hias yang terinspirasi dari bentuk alam yang luwes, mengalir, dan tidak terikat ukuran matematis kaku.
+                </p>
+                <ul class="mt-2 space-y-1 text-xs text-slate-600 list-disc list-inside">
+                  <li><strong>Motif Flora (Tumbuhan):</strong> Sulur daun, bunga teratai, dedaunan, pohon hayat.</li>
+                  <li><strong>Motif Fauna (Hewan):</strong> Burung cenderawasih, kupu-kupu, ikan, gajah, naga.</li>
+                  <li><strong>Motif Figuratif (Manusia):</strong> Bentuk tubuh/wajah manusia yang digayakan (<em>stilasi</em>), seperti pada ukiran Asmat Papua dan topeng.</li>
+                </ul>
+              </div>
+
+              <div class="p-4 rounded-2xl border-2 border-orange-200 bg-orange-50/40">
+                <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-bold bg-orange-100 text-orange-800">Pola Geometris</span>
+                <p class="text-xs sm:text-sm text-slate-700 mt-2">
+                  Pola ragam hias yang disusun dari unsur-unsur ilmu ukur yang teratur, simetris, dan berulang secara ritmis.
+                </p>
+                <ul class="mt-2 space-y-1 text-xs text-slate-600 list-disc list-inside">
+                  <li><strong>Jenis Motif:</strong> <em>Kawung</em> (empat bulatan lonjong simetris), <em>Tumpal</em> (segitiga sama kaki berderet), <em>Pilin/Spiral</em> (huruf S), <em>Meander</em> (garis berliku sudut siku/huruf T), <em>Swastika</em> (silang berputar), <em>Parang</em> (garis miring sejajar).</li>
+                  <li><strong>Aplikasi Benda Pakai:</strong> Kain batik &amp; tenun, ukiran kayu (pintu/meja), gerabah/keramik, serta anyaman bambu/rotan.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BAB 2: SENI MUSIK -->
+      <section data-bab="musik" class="materi-section bg-white rounded-3xl border-2 border-musik-soft shadow-sm overflow-hidden">
+        <div class="bg-gradient-to-r from-musik-main to-musik-accent px-6 py-4 text-white flex items-center justify-between">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider bg-white/20 px-2.5 py-0.5 rounded-full">Kisi-kisi No. 9–17, 30–32, 38</span>
+            <h2 class="font-display text-xl sm:text-2xl font-bold mt-1">BAB 2: SENI MUSIK — Vokal &amp; Alat Musik Sederhana</h2>
+          </div>
+          <svg class="w-10 h-10 text-white/80 shrink-0 hidden sm:block" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/>
+          </svg>
+        </div>
+
+        <div class="p-6 space-y-6">
+          <!-- 2.1 Bernyanyi Solo, Unisono, Peran Juri & Register Suara -->
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+            <div class="materi-card bg-musik-light/60 rounded-2xl p-4 sm:p-5 border border-musik-soft">
+              <h3 class="font-display text-lg font-bold text-musik-dark flex items-center gap-2">
+                <span class="w-7 h-7 rounded-lg bg-musik-main text-white text-sm flex items-center justify-center font-bold">1</span>
+                Bernyanyi Solo, Unisono &amp; Peran Juri
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-700 mt-2">
+                <strong>Bernyanyi Unisono</strong> adalah bernyanyi satu suara secara berkelompok menyanyikan melodi utama yang sama. <strong>Bernyanyi Solo</strong> adalah penyajian vokal tunggal oleh satu penyanyi.
+              </p>
+              <div class="mt-3 bg-white p-3 rounded-xl border border-musik-soft">
+                <p class="text-xs font-bold text-musik-dark">Peran &amp; Aspek Penilaian Juri Lomba Vokal:</p>
+                <p class="text-xs text-slate-600 mt-1">
+                  Juri bertugas mengevaluasi secara objektif dan memberi masukan edukatif berdasarkan empat kriteria: <strong>(1) Materi Suara</strong> (warna suara/timbre &amp; kemerduan), <strong>(2) Teknik Vokal</strong> (intonasi, artikulasi, pernafasan, phrasering), <strong>(3) Ekspresi/Penghayatan</strong> (penjiwaan makna lagu), dan <strong>(4) Penampilan</strong> (penguasaan panggung &amp; kostum).
+                </p>
+              </div>
+            </div>
+
+            <div class="materi-card bg-cyan-50/60 rounded-2xl p-4 sm:p-5 border border-cyan-200/80">
+              <h3 class="font-display text-lg font-bold text-cyan-900 flex items-center gap-2">
+                <span class="w-7 h-7 rounded-lg bg-cyan-600 text-white text-sm flex items-center justify-center font-bold">2</span>
+                Register Suara (Wilayah Nada Manusia)
+              </h3>
+              <div class="mt-2.5 space-y-2 text-xs">
+                <div class="bg-white p-2.5 rounded-xl border border-cyan-100">
+                  <strong class="text-cyan-800">Suara Anak-anak:</strong> Terbagi menjadi 2 jenis, yaitu <strong>Suara Tinggi</strong> dan <strong>Suara Rendah</strong> (belum mengalami perubahan pita suara/mutasi).
+                </div>
+                <div class="bg-white p-2.5 rounded-xl border border-pink-100">
+                  <strong class="text-pink-700">Suara Wanita Dewasa:</strong>
+                  <span class="block mt-0.5 text-slate-600">• <strong>Sopran:</strong> Wilayah nada tinggi wanita (c' – a'')<br/>• <strong>Mezosopran:</strong> Wilayah nada sedang wanita (a – f'')<br/>• <strong>Alto:</strong> Wilayah nada rendah wanita (f – d'')</span>
+                </div>
+                <div class="bg-white p-2.5 rounded-xl border border-sky-100">
+                  <strong class="text-sky-800">Suara Pria Dewasa:</strong>
+                  <span class="block mt-0.5 text-slate-600">• <strong>Tenor:</strong> Wilayah nada tinggi pria (c – a')<br/>• <strong>Bariton:</strong> Wilayah nada sedang pria (A – f')<br/>• <strong>Bas:</strong> Wilayah nada paling rendah pria (F – d')</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2.2 Pernafasan & Teknik Vokal -->
+          <div class="materi-card">
+            <h3 class="font-display text-lg font-bold text-musik-dark flex items-center gap-2 mb-3">
+              <span class="w-7 h-7 rounded-lg bg-musik-main text-white text-sm flex items-center justify-center font-bold">3</span>
+              Teknik Pernafasan &amp; Teknik Vokal
+            </h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3 mb-4">
+              <div class="p-3.5 rounded-2xl bg-slate-50 border border-slate-200">
+                <span class="text-xs font-bold text-slate-500">1. Pernafasan Dada</span>
+                <p class="text-xs text-slate-600 mt-1">Mengisi udara di paru-paru bagian atas (bahu terangkat). <strong>Kurang baik</strong> untuk bernyanyi karena napas pendek dan cepat lelah.</p>
+              </div>
+              <div class="p-3.5 rounded-2xl bg-slate-50 border border-slate-200">
+                <span class="text-xs font-bold text-slate-500">2. Pernafasan Perut</span>
+                <p class="text-xs text-slate-600 mt-1">Menggembungkan perut saat menarik napas. Udara cukup banyak tetapi kurang terkontrol kekuatannya saat dikeluarkan.</p>
+              </div>
+              <div class="p-3.5 rounded-2xl bg-sky-50 border-2 border-musik-main">
+                <span class="text-xs font-bold text-musik-dark">3. Pernafasan Diafragma (Terbaik!)</span>
+                <p class="text-xs text-slate-700 mt-1">Menggunakan sekat rongga dada dan perut (diafragma). Menghasilkan <strong>napas panjang, stabil, bertenaga, dan terkontrol</strong>.</p>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-2.5 text-xs">
+              <div class="p-3 rounded-xl bg-musik-light border border-musik-soft">
+                <strong class="text-musik-dark block">Artikulasi</strong>
+                <span class="text-slate-600">Kejelasan pengucapan huruf hidup (vokal) dan huruf mati (konsonan) saat bernyanyi.</span>
+              </div>
+              <div class="p-3 rounded-xl bg-musik-light border border-musik-soft">
+                <strong class="text-musik-dark block">Phrasering</strong>
+                <span class="text-slate-600">Aturan pemenggalan kalimat lagu yang tepat agar tidak merusak arti syair.</span>
+              </div>
+              <div class="p-3 rounded-xl bg-musik-light border border-musik-soft">
+                <strong class="text-musik-dark block">Intonasi</strong>
+                <span class="text-slate-600">Ketepatan membidik tinggi-rendahnya bunyi setiap nada agar tidak sumbang/fals.</span>
+              </div>
+              <div class="p-3 rounded-xl bg-musik-light border border-musik-soft">
+                <strong class="text-musik-dark block">Resonansi</strong>
+                <span class="text-slate-600">Usaha memperindah dan menggemakan suara di rongga wajah, kepala, dan dada.</span>
+              </div>
+              <div class="p-3 rounded-xl bg-musik-light border border-musik-soft">
+                <strong class="text-musik-dark block">Vibrato</strong>
+                <span class="text-slate-600">Gelombang getaran suara lembut dan teratur pada akhir nada panjang.</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2.3 Pianika (Staccato & Legato), Recorder, Unsur Lagu & Tempo -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div class="materi-card p-4 rounded-2xl bg-sky-50/70 border border-sky-200">
+              <h4 class="font-display font-bold text-musik-dark text-base">4. Alat Musik Pianika &amp; Recorder</h4>
+              <ul class="mt-2 space-y-2 text-xs text-slate-700">
+                <li>
+                  <strong>Teknik Staccato (Pianika):</strong> Memainkan nada secara <strong>pendek dan terputus-putus</strong> (jari langsung diangkat setelah menekan tuts). Ditandai simbol <em>titik (.)</em> di atas atau di bawah kepala not.
+                </li>
+                <li>
+                  <strong>Teknik Legato (Pianika):</strong> Memainkan rangkaian nada secara <strong>bersambung, halus, dan mengalir tanpa terputus</strong>. Ditandai garis lengkung (<em>slur/legatura</em>) yang menghubungkan beberapa not.
+                </li>
+                <li>
+                  <strong>Alat Musik Recorder (Suling):</strong> Dimainkan dengan cara ditiup lembut (seolah mengucapkan suku kata <em>"tu"</em>). <strong>Tangan kiri</strong> di bagian atas (ibu jari menutup lubang belakang 0, jari telunjuk-tengah-manis untuk lubang 1, 2, 3), sedangkan <strong>tangan kanan</strong> di bagian bawah (lubang 4, 5, 6, 7).
+                </li>
+              </ul>
+            </div>
+
+            <div class="materi-card p-4 rounded-2xl bg-cyan-50/70 border border-cyan-200">
+              <h4 class="font-display font-bold text-cyan-900 text-base">5. Unsur-Unsur Lagu &amp; Tempo</h4>
+              <p class="text-xs text-slate-700 mt-1.5">
+                <strong>Unsur Lagu:</strong> <em>Melodi</em> (rangkaian nada berirama), <em>Ritme/Irama</em> (ketukan teratur), <em>Harmoni</em> (keselarasan paduan nada), <em>Birama</em> (jumlah ketukan tiap ruas, mis. 4/4), dan <em>Dinamika</em> (keras lembutnya lagu: <em>forte</em> = keras, <em>piano</em> = lembut).
+              </p>
+              <div class="mt-2.5 bg-white p-2.5 rounded-xl border border-cyan-100 text-xs">
+                <strong class="text-cyan-800 block mb-1">Istilah Tempo Lagu (Kecepatan Ketukan):</strong>
+                <div class="grid grid-cols-2 gap-1 text-slate-600">
+                  <span>• <strong>Largo:</strong> Lambat sekali</span>
+                  <span>• <strong>Adagio:</strong> Lambat penuh perasaan</span>
+                  <span>• <strong>Andante:</strong> Sedang (seperti berjalan)</span>
+                  <span>• <strong>Moderato:</strong> Sedang agak cepat</span>
+                  <span>• <strong>Allegro:</strong> Cepat, hidup, riang</span>
+                  <span>• <strong>Presto:</strong> Sangat cepat</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BAB 3: SENI TARI -->
+      <section data-bab="tari" class="materi-section bg-white rounded-3xl border-2 border-tari-soft shadow-sm overflow-hidden">
+        <div class="bg-gradient-to-r from-tari-main to-tari-accent px-6 py-4 text-white flex items-center justify-between">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider bg-white/20 px-2.5 py-0.5 rounded-full">Kisi-kisi No. 18–25, 33–35, 39–40</span>
+            <h2 class="font-display text-xl sm:text-2xl font-bold mt-1">BAB 3: SENI TARI — Sejarah, Nilai, Unsur &amp; Gerak Dasar</h2>
+          </div>
+          <svg class="w-10 h-10 text-white/80 shrink-0 hidden sm:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 4a2 2 0 100 4 2 2 0 000-4zM6 10c3 1 5 2 6 2s3-1 6-2M9 21l3-9 3 9"/>
+          </svg>
+        </div>
+
+        <div class="p-6 space-y-6">
+          <!-- 3.1 Sejarah & Fungsi Tari Berdasarkan Zaman -->
+          <div class="materi-card">
+            <h3 class="font-display text-lg font-bold text-tari-dark flex items-center gap-2 mb-3">
+              <span class="w-7 h-7 rounded-lg bg-tari-main text-white text-sm flex items-center justify-center font-bold">1</span>
+              Sejarah &amp; Perkembangan Fungsi Tari di Indonesia
+            </h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
+              <div class="p-3.5 rounded-2xl bg-pink-50/70 border border-pink-200">
+                <span class="inline-block px-2 py-0.5 rounded bg-pink-200 text-pink-900 font-bold">1. Masa Prasejarah</span>
+                <p class="text-slate-700 mt-1.5">Bersifat <strong>magis dan sakral</strong> untuk ritual upacara adat (pemujaan roh leluhur, meminta hujan, kesuburan panen). Gerakannya sederhana, berulang, dan menghentak dengan iringan alat pukul sederhana.</p>
+              </div>
+              <div class="p-3.5 rounded-2xl bg-purple-50/70 border border-purple-200">
+                <span class="inline-block px-2 py-0.5 rounded bg-purple-200 text-purple-900 font-bold">2. Masa Hindu-Buddha</span>
+                <p class="text-slate-700 mt-1.5">Berkembang pesat di lingkungan <strong>istana/keraton</strong> dengan aturan baku (<em>pakem</em>) yang halus dan estetika tinggi. Mengangkat kisah epos <strong>Ramayana dan Mahabharata</strong> (contoh: Sendratari Ramayana, Tari Bedhaya, Legong).</p>
+              </div>
+              <div class="p-3.5 rounded-2xl bg-fuchsia-50/70 border border-fuchsia-200">
+                <span class="inline-block px-2 py-0.5 rounded bg-fuchsia-200 text-fuchsia-900 font-bold">3. Masa Indonesia-Islam</span>
+                <p class="text-slate-700 mt-1.5">Tari dimanfaatkan para wali dan ulama sebagai media <strong>dakwah/syiar Islam</strong> serta syukur keagamaan. Syair iringan berisi shalawat dan nasihat kebaikan (contoh: <strong>Tari Saman, Seudati, Zapin</strong>).</p>
+              </div>
+              <div class="p-3.5 rounded-2xl bg-rose-50/70 border border-rose-200">
+                <span class="inline-block px-2 py-0.5 rounded bg-rose-200 text-rose-900 font-bold">4. Pasca Kemerdekaan</span>
+                <p class="text-slate-700 mt-1.5">Berkembang sebagai simbol <strong>semangat perjuangan &amp; nasionalisme</strong>, lahirnya <strong>tari kreasi baru</strong> yang bebas berinovasi, serta menjadi seni pertunjukan hiburan dan <strong>sajian wisata budaya</strong>.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3.2 Unsur Tari, Nilai Tari, Level Tari & Sajian Wisata -->
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+            <div class="materi-card p-4 rounded-2xl bg-tari-light/60 border border-tari-soft">
+              <h4 class="font-display font-bold text-tari-dark text-base">2. Unsur Utama &amp; Pendukung Tari</h4>
+              <p class="text-xs text-slate-700 mt-2">
+                <strong>Unsur Utama (Tri Wiraga):</strong><br/>
+                • <strong>Wiraga (Gerak):</strong> Rangkaian gerak tubuh penari.<br/>
+                • <strong>Wirama (Irama):</strong> Keselarasan gerak dengan ketukan musik.<br/>
+                • <strong>Wirasa (Rasa):</strong> Penjiwaan dan ekspresi emosi penari.
+              </p>
+              <p class="text-xs text-slate-600 mt-2">
+                <strong>Unsur Pendukung:</strong> Musik iringan, tata rias, tata busana (kostum), properti tari (kipas, keris, sampur), tata pentas/panggung, dan tata cahaya.
+              </p>
+            </div>
+
+            <div class="materi-card p-4 rounded-2xl bg-purple-50/60 border border-purple-200">
+              <h4 class="font-display font-bold text-purple-900 text-base">3. Level Gerak Tari</h4>
+              <ul class="mt-2 space-y-1.5 text-xs text-slate-700">
+                <li><strong>• Level Tinggi:</strong> Gerak melompat, melayang, atau berdiri jinjit setinggi mungkin (memberi kesan gagah, dinamis, ceria).</li>
+                <li><strong>• Level Sedang:</strong> Gerak berdiri normal, lutut sedikit ditekuk (<em>mendhak</em>), atau badan condong (kesan wibawa dan fleksibel).</li>
+                <li><strong>• Level Rendah:</strong> Gerak duduk bersimpuh, bersila, jongkok, atau berguling menyentuh lantai (contoh: Tari Saman &amp; Kecak).</li>
+              </ul>
+            </div>
+
+            <div class="materi-card p-4 rounded-2xl bg-pink-50/60 border border-pink-200">
+              <h4 class="font-display font-bold text-pink-900 text-base">4. Nilai &amp; Fungsi Tari Sajian Wisata</h4>
+              <p class="text-xs text-slate-700 mt-2">
+                <strong>Nilai Tari Tradisional:</strong> Mengandung nilai <em>estetis</em> (keindahan), <em>religius</em>, <em>sosial</em> (gotong royong/kekompakan), dan <em>filosofis</em>.
+              </p>
+              <p class="text-xs text-slate-700 mt-2">
+                <strong>Fungsi Tari Sajian Wisata:</strong> Dikemas khusus sebagai daya tarik pariwisata dengan ciri: <strong>durasi lebih singkat/padat</strong>, gerak variatif dan atraktif memikat penonton, namun tetap mempertahankan keaslian ciri khas budaya daerah.
+              </p>
+            </div>
+          </div>
+
+          <!-- 3.3 Ragam Gerak Dasar Tari (Tangan & Kaki) -->
+          <div class="materi-card bg-gradient-to-br from-pink-50 to-purple-50 rounded-2xl p-4 sm:p-5 border border-pink-200">
+            <h3 class="font-display text-lg font-bold text-tari-dark flex items-center gap-2 mb-3">
+              <span class="w-7 h-7 rounded-lg bg-tari-main text-white text-sm flex items-center justify-center font-bold">5</span>
+              Ragam Dasar Gerak Tangan &amp; Gerak Kaki Tari Tradisional
+            </h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+              <div class="bg-white p-3.5 rounded-xl border border-pink-100">
+                <h4 class="font-bold text-pink-700 text-sm mb-2">🖐️ Ragam Gerak Dasar Tangan</h4>
+                <ul class="space-y-1.5 text-slate-700">
+                  <li><strong>• Ngruji / Ngrayung:</strong> Ibu jari ditekuk menempel pada telapak tangan, sedangkan keempat jari lainnya (telunjuk, tengah, manis, kelingking) berdiri tegak merapat.</li>
+                  <li><strong>• Nyempurit:</strong> Ujung ibu jari bertemu dengan ujung jari telunjuk membentuk lingkaran kecil, sementara tiga jari lainnya melengkung berurutan.</li>
+                  <li><strong>• Ukel:</strong> Gerakan memutar pergelangan tangan ke arah dalam maupun ke arah luar secara luwes.</li>
+                  <li><strong>• Kebyak / Kebyok:</strong> Gerakan mengibaskan selendang/sampur menggunakan pergelangan tangan hingga selendang menyangkut atau terlepas dari lengan.</li>
+                  <li><strong>• Ulap-ulap:</strong> Posisi telapak tangan ditekuk di depan dahi seperti orang sedang melihat objek dari kejauhan.</li>
+                </ul>
+              </div>
+
+              <div class="bg-white p-3.5 rounded-xl border border-purple-100">
+                <h4 class="font-bold text-purple-700 text-sm mb-2">🦶 Ragam Gerak Dasar Kaki</h4>
+                <ul class="space-y-1.5 text-slate-700">
+                  <li><strong>• Mendhak:</strong> Posisi kedua lutut ditekuk dan dibuka ke samping untuk merendahkan posisi tubuh sebagai dasar sikap tari Jawa.</li>
+                  <li><strong>• Tanjak:</strong> Sikap berdiri dengan kedua kaki dibuka lebar dan kokoh menyerupai kuda-kuda untuk menunjukkan kegagahan atau kewibawaan.</li>
+                  <li><strong>• Srisig:</strong> Gerakan berjalan atau berlari-lari kecil dengan langkah cepat sambil berjinjit (bertumpu pada ujung telapak kaki).</li>
+                  <li><strong>• Gejug:</strong> Menghentakkan ujung jari kaki ke lantai di bagian belakang tumit kaki yang menjadi tumpuan.</li>
+                  <li><strong>• Debeg:</strong> Menghentakkan telapak kaki bagian depan (ujung kaki) ke lantai secara mantap.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- TAB 2: STUDIO INTERAKTIF SENI BUDAYA                                  -->
+    <!-- ===================================================================== -->
+    <div id="view-studio" class="hidden space-y-6">
+      <!-- 1. Pianika Virtual Interaktif (Staccato vs Legato) -->
+      <section class="bg-white rounded-3xl border-2 border-musik-soft p-5 sm:p-6 shadow-sm">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-slate-100 pb-4">
+          <div>
+            <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-musik-light text-musik-dark">Simulasi Praktik Seni Musik</span>
+            <h2 class="font-display text-xl sm:text-2xl font-bold text-slate-900 mt-1">🎹 Pianika Mini: Rasakan Beda Staccato &amp; Legato</h2>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1">Pilih mode teknik permainan di bawah ini, lalu tekan tuts nada <strong>Do – Re – Mi – Fa – Sol – La – Si – Do'</strong> (atau gunakan tombol keyboard <strong>A S D F G H J K</strong>)!</p>
+          </div>
+
+          <!-- Sakelar Mode Staccato vs Legato -->
+          <div class="flex items-center gap-2 bg-slate-100 p-1.5 rounded-2xl self-start">
+            <button onclick="setPlayMode('legato')" id="btn-mode-legato"
+              class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-musik-main text-white shadow transition">
+              ⌒ Mode Legato (Bersambung)
+            </button>
+            <button onclick="setPlayMode('staccato')" id="btn-mode-staccato"
+              class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-slate-700 hover:bg-white transition">
+              • Mode Staccato (Terputus)
+            </button>
+          </div>
+        </div>
+
+        <!-- Penjelasan Mode Aktif -->
+        <div id="mode-description" class="mt-4 p-3.5 rounded-2xl bg-sky-50 border border-sky-200 text-xs sm:text-sm text-musik-dark flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <span><strong>Mode Aktif: LEGATO (⌒)</strong> — Nada berbunyi panjang, halus, dan bersambung lembut tanpa jeda terputus.</span>
+          <button onclick="playSampleMelody()" class="px-3.5 py-1.5 rounded-xl bg-white text-musik-dark font-bold border border-sky-300 hover:bg-sky-100 transition shrink-0 text-xs">
+            ▶ Putar Contoh Melodi
+          </button>
+        </div>
+
+        <!-- Tuts Pianika -->
+        <div class="mt-5 grid grid-cols-4 sm:grid-cols-8 gap-2 sm:gap-3">
+          <button onclick="playNote(261.63, 'Do (1)', this)" data-key="a" class="piano-key h-32 sm:h-40 rounded-2xl bg-white border-2 border-slate-300 shadow-[0_5px_0_#94A3B8] flex flex-col items-center justify-end pb-3 hover:bg-sky-50">
+            <span class="font-display font-bold text-base text-slate-800">Do</span>
+            <span class="text-xs font-bold text-musik-main">1 (C)</span>
+            <span class="text-[10px] text-slate-400 mt-1 hidden sm:inline">[Tombol A]</span>
+          </button>
+          <button onclick="playNote(293.66, 'Re (2)', this)" data-key="s" class="piano-key h-32 sm:h-40 rounded-2xl bg-white border-2 border-slate-300 shadow-[0_5px_0_#94A3B8] flex flex-col items-center justify-end pb-3 hover:bg-sky-50">
+            <span class="font-display font-bold text-base text-slate-800">Re</span>
+            <span class="text-xs font-bold text-musik-main">2 (D)</span>
+            <span class="text-[10px] text-slate-400 mt-1 hidden sm:inline">[Tombol S]</span>
+          </button>
+          <button onclick="playNote(329.63, 'Mi (3)', this)" data-key="d" class="piano-key h-32 sm:h-40 rounded-2xl bg-white border-2 border-slate-300 shadow-[0_5px_0_#94A3B8] flex flex-col items-center justify-end pb-3 hover:bg-sky-50">
+            <span class="font-display font-bold text-base text-slate-800">Mi</span>
+            <span class="text-xs font-bold text-musik-main">3 (E)</span>
+            <span class="text-[10px] text-slate-400 mt-1 hidden sm:inline">[Tombol D]</span>
+          </button>
+          <button onclick="playNote(349.23, 'Fa (4)', this)" data-key="f" class="piano-key h-32 sm:h-40 rounded-2xl bg-white border-2 border-slate-300 shadow-[0_5px_0_#94A3B8] flex flex-col items-center justify-end pb-3 hover:bg-sky-50">
+            <span class="font-display font-bold text-base text-slate-800">Fa</span>
+            <span class="text-xs font-bold text-musik-main">4 (F)</span>
+            <span class="text-[10px] text-slate-400 mt-1 hidden sm:inline">[Tombol F]</span>
+          </button>
+          <button onclick="playNote(392.00, 'Sol (5)', this)" data-key="g" class="piano-key h-32 sm:h-40 rounded-2xl bg-white border-2 border-slate-300 shadow-[0_5px_0_#94A3B8] flex flex-col items-center justify-end pb-3 hover:bg-sky-50">
+            <span class="font-display font-bold text-base text-slate-800">Sol</span>
+            <span class="text-xs font-bold text-musik-main">5 (G)</span>
+            <span class="text-[10px] text-slate-400 mt-1 hidden sm:inline">[Tombol G]</span>
+          </button>
+          <button onclick="playNote(440.00, 'La (6)', this)" data-key="h" class="piano-key h-32 sm:h-40 rounded-2xl bg-white border-2 border-slate-300 shadow-[0_5px_0_#94A3B8] flex flex-col items-center justify-end pb-3 hover:bg-sky-50">
+            <span class="font-display font-bold text-base text-slate-800">La</span>
+            <span class="text-xs font-bold text-musik-main">6 (A)</span>
+            <span class="text-[10px] text-slate-400 mt-1 hidden sm:inline">[Tombol H]</span>
+          </button>
+          <button onclick="playNote(493.88, 'Si (7)', this)" data-key="j" class="piano-key h-32 sm:h-40 rounded-2xl bg-white border-2 border-slate-300 shadow-[0_5px_0_#94A3B8] flex flex-col items-center justify-end pb-3 hover:bg-sky-50">
+            <span class="font-display font-bold text-base text-slate-800">Si</span>
+            <span class="text-xs font-bold text-musik-main">7 (B)</span>
+            <span class="text-[10px] text-slate-400 mt-1 hidden sm:inline">[Tombol J]</span>
+          </button>
+          <button onclick="playNote(523.25, 'Do Tinggi (1\')', this)" data-key="k" class="piano-key h-32 sm:h-40 rounded-2xl bg-white border-2 border-slate-300 shadow-[0_5px_0_#94A3B8] flex flex-col items-center justify-end pb-3 hover:bg-sky-50">
+            <span class="font-display font-bold text-base text-slate-800">Do'</span>
+            <span class="text-xs font-bold text-musik-main">1' (C5)</span>
+            <span class="text-[10px] text-slate-400 mt-1 hidden sm:inline">[Tombol K]</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- 2. Galeri Visual Ragam Hias & Teknik Menggambar (Seni Rupa) -->
+      <section class="bg-white rounded-3xl border-2 border-rupa-soft p-5 sm:p-6 shadow-sm">
+        <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-rupa-light text-rupa-dark">Eksplorasi Visual Seni Rupa</span>
+        <h2 class="font-display text-xl sm:text-2xl font-bold text-slate-900 mt-1">🎨 Galeri Pola Ragam Hias &amp; Teknik Menggambar</h2>
+        <p class="text-xs sm:text-sm text-slate-600 mt-1">Klik tombol pola di bawah untuk membandingkan perbedaan visual pola geometris, pola organis, serta teknik arsir dan pointilis.</p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-4">
+          <!-- Kartu SVG Kawung (Geometris) -->
+          <div class="p-4 rounded-2xl bg-orange-50/60 border border-orange-200 flex flex-col items-center text-center">
+            <svg class="w-28 h-28 rounded-xl bg-white p-2 border border-orange-200 shadow-2xs" viewBox="0 0 100 100">
+              <ellipse cx="50" cy="25" rx="12" ry="22" fill="#FDBA74" stroke="#C2410C" stroke-width="2"/>
+              <ellipse cx="50" cy="75" rx="12" ry="22" fill="#FDBA74" stroke="#C2410C" stroke-width="2"/>
+              <ellipse cx="25" cy="50" rx="22" ry="12" fill="#FDBA74" stroke="#C2410C" stroke-width="2"/>
+              <ellipse cx="75" cy="50" rx="22" ry="12" fill="#FDBA74" stroke="#C2410C" stroke-width="2"/>
+              <circle cx="50" cy="50" r="6" fill="#EA580C"/>
+            </svg>
+            <h3 class="font-bold text-sm text-rupa-dark mt-3">Pola Geometris: Kawung</h3>
+            <p class="text-xs text-slate-600 mt-1">Empat bulatan lonjong simetris beraturan yang melambangkan kesucian dan pengendalian diri.</p>
+          </div>
+
+          <!-- Kartu SVG Tumpal (Geometris) -->
+          <div class="p-4 rounded-2xl bg-amber-50/60 border border-amber-200 flex flex-col items-center text-center">
+            <svg class="w-28 h-28 rounded-xl bg-white p-2 border border-amber-200 shadow-2xs" viewBox="0 0 100 100">
+              <polygon points="10,85 30,20 50,85" fill="#FCD34D" stroke="#B45309" stroke-width="2"/>
+              <polygon points="50,85 70,20 90,85" fill="#F59E0B" stroke="#B45309" stroke-width="2"/>
+              <line x1="5" y1="85" x2="95" y2="85" stroke="#78350F" stroke-width="3"/>
+            </svg>
+            <h3 class="font-bold text-sm text-amber-800 mt-3">Pola Geometris: Tumpal</h3>
+            <p class="text-xs text-slate-600 mt-1">Deretan segitiga sama kaki berulang, sering menghiasi bagian tepi kain batik dan songket.</p>
+          </div>
+
+          <!-- Kartu SVG Flora (Organis) -->
+          <div class="p-4 rounded-2xl bg-emerald-50/60 border border-emerald-200 flex flex-col items-center text-center">
+            <svg class="w-28 h-28 rounded-xl bg-white p-2 border border-emerald-200 shadow-2xs" viewBox="0 0 100 100">
+              <path d="M20,85 Q45,50 80,20" fill="none" stroke="#059669" stroke-width="3" stroke-linecap="round"/>
+              <path d="M40,62 C25,55 25,40 42,45 C48,47 45,58 40,62 Z" fill="#34D399" stroke="#047857" stroke-width="1.5"/>
+              <path d="M60,42 C65,25 80,25 75,42 C73,48 62,45 60,42 Z" fill="#34D399" stroke="#047857" stroke-width="1.5"/>
+              <circle cx="80" cy="20" r="8" fill="#F472B6" stroke="#BE185D" stroke-width="1.5"/>
+            </svg>
+            <h3 class="font-bold text-sm text-emerald-800 mt-3">Pola Organis: Sulur Flora</h3>
+            <p class="text-xs text-slate-600 mt-1">Garis lengkung luwes menyerupai sulur tumbuhan dan bunga yang mengalir alami.</p>
+          </div>
+
+          <!-- Kartu SVG Teknik Pointilis vs Arsir -->
+          <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 flex flex-col items-center text-center">
+            <svg class="w-28 h-28 rounded-xl bg-white p-2 border border-slate-200 shadow-2xs" viewBox="0 0 100 100">
+              <circle cx="50" cy="50" r="36" fill="none" stroke="#334155" stroke-width="2"/>
+              <!-- Titik pointilis -->
+              <circle cx="35" cy="35" r="2" fill="#0F172A"/><circle cx="42" cy="32" r="2" fill="#0F172A"/>
+              <circle cx="32" cy="44" r="2" fill="#0F172A"/><circle cx="40" cy="42" r="2" fill="#0F172A"/>
+              <circle cx="36" cy="52" r="2" fill="#0F172A"/><circle cx="45" cy="50" r="1.5" fill="#475569"/>
+              <circle cx="55" cy="45" r="1" fill="#94A3B8"/><circle cx="65" cy="55" r="1" fill="#94A3B8"/>
+              <!-- Garis arsir silang -->
+              <line x1="52" y1="60" x2="72" y2="40" stroke="#334155" stroke-width="1.5"/>
+              <line x1="56" y1="66" x2="76" y2="46" stroke="#334155" stroke-width="1.5"/>
+              <line x1="52" y1="45" x2="72" y2="65" stroke="#334155" stroke-width="1.5"/>
+            </svg>
+            <h3 class="font-bold text-sm text-slate-800 mt-3">Teknik Pointilis &amp; Arsir</h3>
+            <p class="text-xs text-slate-600 mt-1">Kerapatan titik (pointilis) dan garis silang (arsir) membentuk efek gelap-terang dimensi.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Kartu Hafalan Cepat Istilah Seni Tari -->
+      <section class="bg-white rounded-3xl border-2 border-tari-soft p-5 sm:p-6 shadow-sm">
+        <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-tari-light text-tari-dark">Kartu Hafalan Interaktif Seni Tari</span>
+        <h2 class="font-display text-xl sm:text-2xl font-bold text-slate-900 mt-1">💃 Klik Kartu untuk Menguji Hafalan Gerak &amp; Level Tari</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 mt-4" id="flashcard-grid">
+          <!-- Diisi via JS -->
+        </div>
+      </section>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- TAB 3: SIMULASI UJIAN PREDIKSI ASAS (40 SOAL LENGKAP)                 -->
+    <!-- ===================================================================== -->
+    <div id="view-latihan" class="hidden space-y-6">
+      <!-- Panel Kontrol Ujian (Timer, Progres, Submit) -->
+      <div class="bg-white rounded-2xl border-2 border-pink-100 p-4 shadow-sm flex flex-col md:flex-row items-center justify-between gap-4">
+        <div class="flex items-center gap-4">
+          <div class="px-4 py-2 rounded-xl bg-amber-50 border border-amber-200 text-center">
+            <span class="text-[10px] font-bold uppercase tracking-wider text-amber-700 block">Sisa Waktu</span>
+            <span id="exam-timer" class="font-display text-lg font-bold text-slate-900">90:00</span>
+          </div>
+          <div>
+            <p class="text-xs sm:text-sm font-bold text-slate-800">
+              Terjawab: <span id="answered-count" class="text-musik-main">0</span> / 40 Soal
+            </p>
+            <div class="w-40 sm:w-56 h-2.5 bg-slate-100 rounded-full overflow-hidden mt-1.5">
+              <div id="progress-bar" class="h-full bg-gradient-to-r from-rupa-main via-musik-main to-tari-main transition-all duration-300" style="width: 0%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2 w-full md:w-auto justify-end">
+          <button onclick="resetExam()" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold text-slate-600 bg-slate-100 hover:bg-slate-200 transition">
+            ↺ Ulangi Ujian
+          </button>
+          <button onclick="submitExam()" class="px-5 py-2 rounded-xl text-xs sm:text-sm font-bold text-white bg-gradient-to-r from-musik-main to-tari-main hover:opacity-95 shadow transition">
+            ✓ Selesai &amp; Koreksi Nilai
+          </button>
+        </div>
+      </div>
+
+      <!-- Hasil Skor Banner (Muncul setelah submit) -->
+      <div id="score-banner" class="hidden rounded-3xl p-6 bg-gradient-to-r from-amber-50 via-sky-50 to-pink-50 border-2 border-amber-300 shadow-md">
+        <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+          <div>
+            <span class="px-3 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800">Hasil Evaluasi Simulasi ASAS</span>
+            <h2 class="font-display text-2xl font-bold text-slate-900 mt-2">
+              Skor Akhir Kamu: <span id="final-score" class="text-musik-main">0</span> / 100
+            </h2>
+            <p id="score-summary" class="text-sm text-slate-700 mt-1"></p>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <div class="px-4 py-2.5 rounded-2xl bg-white border border-slate-200 text-center">
+              <span class="text-xs text-slate-500 block">PG + Menjodohkan</span>
+              <strong id="obj-score-detail" class="text-base text-slate-900">0 / 35 Benar</strong>
+            </div>
+            <div class="px-4 py-2.5 rounded-2xl bg-white border border-slate-200 text-center">
+              <span class="text-xs text-slate-500 block">Status KKM (75)</span>
+              <strong id="kkm-status" class="text-base text-emerald-600">LULUS</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Navigasi Nomor Soal Cepat -->
+      <details class="bg-white rounded-2xl border border-slate-200 p-4 shadow-2xs" open>
+        <summary class="text-xs sm:text-sm font-bold text-slate-700 cursor-pointer select-none">
+          🧭 Peta Navigasi Nomor Soal (Klik nomor untuk melompat ke soal)
+        </summary>
+        <div id="question-nav-grid" class="grid grid-cols-8 sm:grid-cols-10 md:grid-cols-20 gap-1.5 mt-3">
+          <!-- Diisi otomatis via JS -->
+        </div>
+      </details>
+
+      <!-- BAGIAN A: PILIHAN GANDA (NO 1 - 25) -->
+      <div class="space-y-4">
+        <div class="flex items-center gap-2">
+          <span class="px-3 py-1 rounded-xl bg-slate-900 text-white font-display font-bold text-sm">BAGIAN A</span>
+          <h3 class="font-display text-lg sm:text-xl font-bold text-slate-900">Soal Pilihan Ganda (Nomor 1 – 25)</h3>
+        </div>
+        <div id="pg-container" class="space-y-4"></div>
+      </div>
+
+      <!-- BAGIAN B: MENJODOHKAN (NO 26 - 35) -->
+      <div class="space-y-4 pt-4">
+        <div class="flex items-center gap-2">
+          <span class="px-3 py-1 rounded-xl bg-musik-main text-white font-display font-bold text-sm">BAGIAN B</span>
+          <h3 class="font-display text-lg sm:text-xl font-bold text-slate-900">Soal Menjodohkan (Nomor 26 – 35)</h3>
+        </div>
+        <div class="bg-white rounded-3xl border border-slate-200 p-4 sm:p-6 shadow-sm">
+          <p class="text-xs sm:text-sm text-slate-600 mb-4">
+            Pasangkan pernyataan/indikator soal di sebelah kiri dengan istilah atau konsep yang paling tepat pada menu pilihan di sebelah kanan!
+          </p>
+          <div id="matching-container" class="space-y-3"></div>
+        </div>
+      </div>
+
+      <!-- BAGIAN C: URAIAN (NO 36 - 40) -->
+      <div class="space-y-4 pt-4">
+        <div class="flex items-center gap-2">
+          <span class="px-3 py-1 rounded-xl bg-tari-main text-white font-display font-bold text-sm">BAGIAN C</span>
+          <h3 class="font-display text-lg sm:text-xl font-bold text-slate-900">Soal Uraian &amp; Analisis (Nomor 36 – 40)</h3>
+        </div>
+        <div id="essay-container" class="space-y-4"></div>
+      </div>
+
+      <!-- Tombol Koreksi Bawah -->
+      <div class="flex justify-center pt-4 pb-6">
+        <button onclick="submitExam()" class="px-8 py-3.5 rounded-2xl text-sm sm:text-base font-bold text-white bg-gradient-to-r from-rupa-main via-musik-main to-tari-main shadow-lg hover:opacity-95 transition transform hover:-translate-y-0.5">
+          ✓ Koreksi Semua Jawaban &amp; Lihat Pembahasan Lengkap
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER DENGAN TOMBOL DUKUNGAN -->
+  <footer class="bg-white border-t border-amber-100 mt-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="text-center sm:text-left">
+        <p class="font-display font-bold text-slate-800 text-sm">
+          Sinau Seni Budaya — Modul Persiapan ASAS Gasal Kelas VII TP 2026/2027
+        </p>
+        <p class="text-xs text-slate-500 mt-0.5">
+          Disusun sesuai Kisi-Kisi MGMP Seni Budaya SMP Kabupaten Klaten • Semoga sukses meraih nilai terbaik!
+        </p>
+      </div>
+
+      <a href="https://sociabuzz.com/nipp21" target="_blank" rel="noopener noreferrer"
+         class="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-bold text-amber-900 bg-amber-100 hover:bg-amber-200 border border-amber-300 transition">
+        <span>☕ Traktir Kopi / Dukung Kreator</span>
+        <span class="underline">sociabuzz.com/nipp21</span>
+      </a>
+    </div>
+  </footer>
+
+  <!-- MODAL NOTIFIKASI KUSTOM (PENGGANTI ALERT) -->
+  <div id="custom-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/40 backdrop-blur-xs p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-xl border border-slate-100 text-center space-y-4">
+      <div id="modal-icon" class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-600 mx-auto flex items-center justify-center text-2xl font-bold">
+        🎉
+      </div>
+      <h3 id="modal-title" class="font-display text-xl font-bold text-slate-900">Judul</h3>
+      <p id="modal-body" class="text-sm text-slate-600 leading-relaxed">Pesan</p>
+      <button onclick="closeModal()" class="w-full py-2.5 rounded-xl bg-slate-900 text-white font-bold text-sm hover:bg-slate-800 transition">
+        Mengerti, Lihat Hasil
+      </button>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. DATA FLASHCARD STUDIO INTERAKTIF (SENI TARI)
+    // =========================================================================
+    const flashcardsData = [
+      { front: 'Gerak Tangan: Ngruji / Ngrayung', back: 'Ibu jari menempel pada telapak tangan, sedangkan keempat jari lainnya berdiri tegak merapat.' },
+      { front: 'Gerak Tangan: Nyempurit', back: 'Ujung ibu jari bertemu ujung jari telunjuk membentuk lingkaran, tiga jari lainnya melengkung.' },
+      { front: 'Gerak Tangan: Kebyak / Kebyok', back: 'Mengibaskan sampur/selendang menggunakan pergelangan tangan hingga menyangkut atau terlepas.' },
+      { front: 'Gerak Kaki: Srisig', back: 'Berjalan atau berlari-lari kecil dengan langkah cepat sambil berjinjit di atas ujung telapak kaki.' },
+      { front: 'Gerak Kaki: Mendhak & Tanjak', back: 'Mendhak = lutut ditekuk merendahkan badan; Tanjak = kaki dibuka kokoh seperti kuda-kuda.' },
+      { front: 'Level Tari: Tinggi, Sedang, Rendah', back: 'Tinggi = melompat/jinjit; Sedang = berdiri normal/condong; Rendah = duduk bersimpuh/jongkok/rebah.' }
+    ];
+
+    function renderFlashcards() {
+      const container = document.getElementById('flashcard-grid');
+      container.innerHTML = flashcardsData.map((item, idx) => `
+        <button onclick="toggleFlashcard(${idx})" id="fc-${idx}"
+          class="text-left p-4 rounded-2xl border-2 border-pink-200 bg-pink-50/50 hover:bg-pink-100/70 transition min-h-[115px] flex flex-col justify-between">
+          <div class="flex items-center justify-between w-full">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-tari-main" id="fc-label-${idx}">Istilah Tari</span>
+            <span class="text-xs text-slate-400">Klik balik ↻</span>
+          </div>
+          <p class="font-bold text-sm text-slate-800 mt-2" id="fc-text-${idx}">${item.front}</p>
+        </button>
+      `).join('');
+    }
+
+    const fcState = {};
+    function toggleFlashcard(idx) {
+      fcState[idx] = !fcState[idx];
+      const card = document.getElementById(`fc-${idx}`);
+      const label = document.getElementById(`fc-label-${idx}`);
+      const text = document.getElementById(`fc-text-${idx}`);
+      if (fcState[idx]) {
+        card.className = 'text-left p-4 rounded-2xl border-2 border-purple-300 bg-purple-50 transition min-h-[115px] flex flex-col justify-between';
+        label.textContent = 'Penjelasan Gerak';
+        label.className = 'text-[11px] font-bold uppercase tracking-wider text-purple-700';
+        text.textContent = flashcardsData[idx].back;
+        text.className = 'text-xs sm:text-sm text-slate-700 mt-2 leading-relaxed';
+      } else {
+        card.className = 'text-left p-4 rounded-2xl border-2 border-pink-200 bg-pink-50/50 hover:bg-pink-100/70 transition min-h-[115px] flex flex-col justify-between';
+        label.textContent = 'Istilah Tari';
+        label.className = 'text-[11px] font-bold uppercase tracking-wider text-tari-main';
+        text.textContent = flashcardsData[idx].front;
+        text.className = 'font-bold text-sm text-slate-800 mt-2';
+      }
+    }
+
+    // =========================================================================
+    // 2. WEB AUDIO API — PIANIKA INTERAKTIF (STACCATO VS LEGATO)
+    // =========================================================================
+    let audioCtx = null;
+    let playMode = 'legato'; // 'legato' atau 'staccato'
+
+    function setPlayMode(mode) {
+      playMode = mode;
+      const btnLegato = document.getElementById('btn-mode-legato');
+      const btnStaccato = document.getElementById('btn-mode-staccato');
+      const desc = document.getElementById('mode-description');
+
+      if (mode === 'legato') {
+        btnLegato.className = 'px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-musik-main text-white shadow transition';
+        btnStaccato.className = 'px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-slate-700 hover:bg-white transition';
+        desc.firstElementChild.innerHTML = '<strong>Mode Aktif: LEGATO (⌒)</strong> — Nada berbunyi panjang, halus, dan bersambung lembut tanpa jeda terputus.';
+      } else {
+        btnStaccato.className = 'px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-amber-500 text-white shadow transition';
+        btnLegato.className = 'px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-slate-700 hover:bg-white transition';
+        desc.firstElementChild.innerHTML = '<strong>Mode Aktif: STACCATO (•)</strong> — Nada berbunyi pendek, tegas, dan terputus-putus saat tuts ditekan.';
+      }
+    }
+
+    function playNote(freq, label, btnEl) {
+      if (!audioCtx) {
+        audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      }
+      if (audioCtx.state === 'suspended') {
+        audioCtx.resume();
+      }
+
+      const now = audioCtx.currentTime;
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+
+      // Karakter suara mirip pianika (triangle + sedikit harmonik)
+      osc.type = 'triangle';
+      osc.frequency.setValueAtTime(freq, now);
+
+      const duration = playMode === 'staccato' ? 0.16 : 0.75;
+      gain.gain.setValueAtTime(0.001, now);
+      gain.gain.linearRampToValueAtTime(0.32, now + 0.02);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + duration);
+
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+
+      osc.start(now);
+      osc.stop(now + duration + 0.03);
+
+      if (btnEl) {
+        btnEl.classList.add('active-key');
+        setTimeout(() => btnEl.classList.remove('active-key'), 160);
+      }
+    }
+
+    function playSampleMelody() {
+      const notes = [
+        { f: 261.63, k: 'a' }, { f: 293.66, k: 's' }, { f: 329.63, k: 'd' }, { f: 261.63, k: 'a' },
+        { f: 329.63, k: 'd' }, { f: 349.23, k: 'f' }, { f: 392.00, k: 'g' }
+      ];
+      const step = playMode === 'staccato' ? 320 : 420;
+      notes.forEach((n, i) => {
+        setTimeout(() => {
+          const btn = document.querySelector(`[data-key="${n.k}"]`);
+          playNote(n.f, '', btn);
+        }, i * step);
+      });
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (document.activeElement.tagName === 'INPUT' || document.activeElement.tagName === 'TEXTAREA') return;
+      const btn = document.querySelector(`[data-key="${e.key.toLowerCase()}"]`);
+      if (btn) btn.click();
+    });
+
+    // =========================================================================
+    // 3. BANK SOAL PREDIKSI ASAS GASAL SENI BUDAYA (40 SOAL SESUAI KISI-KISI)
+    // =========================================================================
+    const pgQuestions = [
+      // --- SENI RUPA (1 - 8) ---
+      {
+        no: 1, bab: 'Seni Rupa',
+        q: 'Pada zaman prasejarah, manusia purba menggambar objek hewan buruan dan cap tangan pada dinding gua menggunakan pewarna alami dari tanah liat serta arang. Berdasarkan sejarah seni rupa, fungsi utama kegiatan menggambar pada masa tersebut adalah ....',
+        opts: [
+          'A. Sebagai barang komersial yang diperjualbelikan antarkelompok',
+          'B. Sebagai sarana ritual spiritual, permohonan keselamatan, dan komunikasi visual',
+          'C. Untuk memenuhi tugas pameran seni rupa modern',
+          'D. Sebagai hiasan interior rumah tangga masyarakat kota'
+        ],
+        ans: 1,
+        exp: 'Pada zaman prasejarah, lukisan dinding gua (seperti di Gua Leang-Leang) berfungsi sebagai simbol magis-religius, ritual permohonan keselamatan berburu, dan media komunikasi sebelum mengenal tulisan.'
+      },
+      {
+        no: 2, bab: 'Seni Rupa',
+        q: 'Rina menggambar sketsa buah apel dengan pensil 2B, lalu ia menggosokkan kapas secara lembut pada bagian bayangan sehingga menghasilkan gradasi gelap-terang yang halus tanpa garis tegas. Teknik menggambar yang diterapkan Rina adalah ....',
+        opts: [
+          'A. Teknik Pointilis',
+          'B. Teknik Plakat',
+          'C. Teknik Dussel (Gosok)',
+          'D. Teknik Linear'
+        ],
+        ans: 2,
+        exp: 'Teknik Dussel (gosok) dilakukan dengan menggosok goresan pensil lunak atau krayon menggunakan jari, kapas, atau paper stump untuk memperoleh efek gelap-terang yang halus.'
+      },
+      {
+        no: 3, bab: 'Seni Rupa',
+        q: 'Dalam proses penciptaan karya seni rupa terapan maupun kerajinan, langkah awal berupa perencanaan pola, sketsa bentuk, dan perhitungan fungsi sebelum produk dibuat secara nyata disebut ....',
+        opts: [
+          'A. Apresiasi',
+          'B. Desain',
+          'C. Pameran',
+          'D. Reproduksi'
+        ],
+        ans: 1,
+        exp: 'Desain adalah kegiatan merancang pola, bentuk, dan struktur suatu karya sebelum diwujudkan menjadi benda nyata agar memenuhi unsur estetika dan fungsi.'
+      },
+      {
+        no: 4, bab: 'Seni Rupa',
+        q: 'Perhatikan ciri motif ragam hias berikut: memiliki bentuk lengkung yang luwes, mengalir bebas menyerupai sulur dedaunan, kelopak bunga teratai, serta burung cenderawasih. Motif ragam hias tersebut termasuk ke dalam jenis pola ....',
+        opts: [
+          'A. Pola Geometris',
+          'B. Pola Organis (Flora dan Fauna)',
+          'C. Pola Meander',
+          'D. Pola Tumpal'
+        ],
+        ans: 1,
+        exp: 'Pola organis terinspirasi dari makhluk hidup di alam yang bentuknya luwes dan tidak kaku secara matematis, meliputi motif flora (tumbuhan), fauna (hewan), dan figuratif.'
+      },
+      {
+        no: 5, bab: 'Seni Rupa',
+        q: 'Motif ragam hias tradisional Jawa yang tersusun dari empat bulatan lonjong simetris mengelilingi satu titik pusat seperti irisan buah kolang-kaling disebut motif ....',
+        opts: [
+          'A. Kawung',
+          'B. Pilin Berganda',
+          'C. Parang Rusak',
+          'D. Megamendung'
+        ],
+        ans: 0,
+        exp: 'Motif Kawung merupakan pola geometris klasik berbentuk empat bulatan lonjong simetris yang melambangkan kesucian, keadilan, dan pengendalian diri.'
+      },
+      {
+        no: 6, bab: 'Seni Rupa',
+        q: 'Ragam hias yang disusun dari deretan bentuk segitiga sama kaki yang berulang secara teratur dan biasanya menghiasi bagian pinggir kain songket atau batik disebut motif ....',
+        opts: [
+          'A. Swastika',
+          'B. Tumpal',
+          'C. Sulur',
+          'D. Figuratif'
+        ],
+        ans: 1,
+        exp: 'Motif Tumpal adalah motif geometris berbentuk deretan segitiga sama kaki yang umumnya ditempatkan sebagai hiasan tepi (pinggiran) pada kain tradisional Nusantara.'
+      },
+      {
+        no: 7, bab: 'Seni Rupa',
+        q: 'Salah satu ciri utama pola ragam hias geometris dibandingkan dengan pola organis adalah ....',
+        opts: [
+          'A. Bentuknya selalu meniru anatomi hewan buas secara realistis',
+          'B. Susunannya tidak beraturan dan menghindari garis lurus maupun lengkung terukur',
+          'C. Dibangun dari unsur ilmu ukur yang teratur, simetris, dan berulang secara ritmis',
+          'D. Hanya dapat diterapkan pada lukisan kanvas cat minyak'
+        ],
+        ans: 2,
+        exp: 'Pola geometris dicirikan oleh keteraturan matematis, simetri, serta pengulangan bentuk dasar seperti garis, lingkaran, segitiga, dan segiempat.'
+      },
+      {
+        no: 8, bab: 'Seni Rupa',
+        q: '(HOTS) Seorang perajin ingin mendesain taplak meja berbentuk persegi menggunakan pola geometris tradisional. Agar komposisi terlihat dinamis di bagian tengah namun tetap kokoh mengunci bagian tepi kain, kombinasi pola geometris yang paling harmonis adalah ....',
+        opts: [
+          'A. Motif Kawung berulang di bidang tengah dan motif Tumpal berderet di sepanjang tepi kain',
+          'B. Gambar pemandangan gunung realistis di tengah tanpa bingkai tepi',
+          'C. Coretan abstrak acak di seluruh permukaan tanpa pengulangan pola',
+          'D. Motif sulur tanaman merambat bebas tanpa garis pembatas sudut'
+        ],
+        ans: 0,
+        exp: 'Motif Kawung sangat cocok mengisi bidang tengah secara berulang (repetitif), sedangkan motif Tumpal (segitiga berderet) berfungsi sebagai bingkai geometris yang mempertegas tepi kain.'
+      },
+
+      // --- SENI MUSIK (9 - 17) ---
+      {
+        no: 9, bab: 'Seni Musik',
+        q: 'Dalam sebuah ajang festival menyanyi solo tingkat SMP, dewan juri menilai para peserta. Selain menentukan pemenang secara objektif, peran penting dewan juri bagi perkembangan peserta adalah ....',
+        opts: [
+          'A. Menggantikan peserta bernyanyi di atas panggung saat lupa lirik',
+          'B. Memberikan evaluasi konstruktif terkait teknik vokal, intonasi, dan penghayatan lagu',
+          'C. Mengatur tata lampu dan penjualan tiket penonton',
+          'D. Memilih peserta hanya berdasarkan kemewahan pakaian yang dikenakan'
+        ],
+        ans: 1,
+        exp: 'Juri berperan menilai secara adil berdasarkan kriteria musikal (materi suara, teknik vokal, penghayatan, penampilan) sekaligus memberi masukan edukatif untuk meningkatkan kemampuan penyanyi.'
+      },
+      {
+        no: 10, bab: 'Seni Musik',
+        q: 'Sinta memiliki wilayah jangkauan nada vokal paling tinggi di antara anggota paduan suara putri di sekolahnya. Dalam pembagian register suara wanita dewasa, jenis suara Sinta dikategorikan sebagai ....',
+        opts: [
+          'A. Alto',
+          'B. Mezosopran',
+          'C. Sopran',
+          'D. Tenor'
+        ],
+        ans: 2,
+        exp: 'Register suara wanita dari tinggi ke rendah adalah Sopran (tinggi), Mezosopran (sedang), dan Alto (rendah).'
+      },
+      {
+        no: 11, bab: 'Seni Musik',
+        q: 'Urutan pembagian register suara pria dewasa dari wilayah nada paling tinggi hingga wilayah nada paling rendah yang tepat adalah ....',
+        opts: [
+          'A. Bas – Bariton – Tenor',
+          'B. Tenor – Bariton – Bas',
+          'C. Sopran – Alto – Bas',
+          'D. Bariton – Tenor – Alto'
+        ],
+        ans: 1,
+        exp: 'Register suara pria dewasa berurutan dari nada tinggi ke rendah adalah Tenor (tinggi), Bariton (sedang), dan Bas (rendah).'
+      },
+      {
+        no: 12, bab: 'Seni Musik',
+        q: 'Teknik pernafasan yang paling dianjurkan dalam bernyanyi karena memungkinkan rongga dada mengembang maksimal, menghasilkan napas panjang, stabil, dan tidak membuat bahu cepat lelah adalah ....',
+        opts: [
+          'A. Pernafasan Dada',
+          'B. Pernafasan Bahu',
+          'C. Pernafasan Diafragma',
+          'D. Pernafasan Tenggorokan'
+        ],
+        ans: 2,
+        exp: 'Pernafasan diafragma memanfaatkan otot sekat antara rongga dada dan perut sehingga penyimpanan udara lebih optimal dan tekanan suara lebih stabil.'
+      },
+      {
+        no: 13, bab: 'Seni Musik',
+        q: 'Ketika menyanyikan lagu nasional "Indonesia Pusaka", Dimas memastikan setiap huruf vokal (a, i, u, e, o) dan konsonan terdengar jelas oleh pendengar sehingga pesan syair tersampaikan dengan baik. Teknik vokal yang dikuasai Dimas adalah ....',
+        opts: [
+          'A. Artikulasi',
+          'B. Vibrato',
+          'C. Falsetto',
+          'D. Improvisasi'
+        ],
+        ans: 0,
+        exp: 'Artikulasi adalah cara pengucapan kata dan huruf demi huruf secara jelas dan tepat saat bernyanyi.'
+      },
+      {
+        no: 14, bab: 'Seni Musik',
+        q: 'Pada partitur lagu yang dimainkan dengan pianika, terdapat tanda titik (.) tepat di atas beberapa kepala not. Tanda tersebut menginstruksikan pemain untuk memainkan nada dengan teknik ....',
+        opts: [
+          'A. Legato, yaitu nada dimainkan bersambung halus tanpa putus',
+          'B. Staccato, yaitu nada dimainkan pendek dan terputus-putus',
+          'C. Crescendo, yaitu suara semakin lama semakin keras',
+          'D. Fermata, yaitu nada ditahan sepanjang mungkin'
+        ],
+        ans: 1,
+        exp: 'Tanda titik di atas atau bawah kepala not adalah simbol Staccato yang berarti nada dimainkan secara pendek dan terputus-putus.'
+      },
+      {
+        no: 15, bab: 'Seni Musik',
+        q: 'Posisi penjarian yang benar saat memainkan alat musik tiup rekorder (recorder) sopran adalah ....',
+        opts: [
+          'A. Tangan kanan memegang bagian atas dan tangan kiri di bagian bawah',
+          'B. Tangan kiri berada di bagian atas (menutup lubang 0–3) dan tangan kanan di bagian bawah (lubang 4–7)',
+          'C. Kedua ibu jari digunakan untuk menutup lubang bagian depan',
+          'D. Ditiup sekuat tenaga dengan mulut menggembung agar bunyinya melengking'
+        ],
+        ans: 1,
+        exp: 'Pada permainan rekorder, tangan kiri selalu di bagian atas (ibu jari menutup lubang belakang, jari telunjuk-tengah-manis untuk lubang 1–3) dan tangan kanan di bawah (lubang 4–7) dengan tiupan lembut ("tu").'
+      },
+      {
+        no: 16, bab: 'Seni Musik',
+        q: 'Rangkaian nada-nada yang disusun berdasarkan tinggi-rendah dan panjang-pendeknya sehingga membentuk alunan lagu yang indah dan mudah dikenali disebut ....',
+        opts: [
+          'A. Melodi',
+          'B. Birama',
+          'C. Timbre',
+          'D. Tempo'
+        ],
+        ans: 0,
+        exp: 'Melodi adalah rangkaian nada yang bergerak naik-turun dalam satu kesatuan irama sehingga menjadi jiwa utama sebuah lagu.'
+      },
+      {
+        no: 17, bab: 'Seni Musik',
+        q: 'Lagu "Hari Merdeka" karya H. Mutahar dinyanyikan dengan penuh semangat, riang, dan ketukan cepat. Tanda tempo yang sesuai dengan karakter lagu tersebut adalah ....',
+        opts: [
+          'A. Largo (lambat sekali)',
+          'B. Adagio (lambat penuh perasaan)',
+          'C. Allegro (cepat dan riang)',
+          'D. Lento (sangat lambat)'
+        ],
+        ans: 2,
+        exp: 'Allegro merupakan istilah tempo cepat, hidup, dan bersemangat yang cocok untuk lagu-lagu perjuangan bertempo cepat.'
+      },
+
+      // --- SENI TARI (18 - 25) ---
+      {
+        no: 18, bab: 'Seni Tari',
+        q: 'Pada masa prasejarah, masyarakat melakukan tarian secara melingkar dengan gerakan kaki menghentak-hentak bumi diiringi bunyi alat pukul sederhana. Tujuan utama tarian pada masa tersebut adalah ....',
+        opts: [
+          'A. Sarana ritual magis untuk pemujaan roh nenek moyang dan permohonan kesuburan/hujan',
+          'B. Pertunjukan komersial bagi wisatawan mancanegara',
+          'C. Pementasan kisah epos Mahabharata di dalam keraton',
+          'D. Lomba tari kreasi modern antarprovinsi'
+        ],
+        ans: 0,
+        exp: 'Pada masa prasejarah, tari memiliki fungsi ritual magis/sakral untuk berkomunikasi dengan roh leluhur, meminta hujan, kesuburan, dan keselamatan.'
+      },
+      {
+        no: 19, bab: 'Seni Tari',
+        q: 'Masuknya kebudayaan Hindu-Buddha membawa pengaruh besar terhadap perkembangan seni tari di lingkungan keraton/istana, salah satunya ditandai dengan ....',
+        opts: [
+          'A. Hilangnya seluruh aturan gerak dalam tarian',
+          'B. Munculnya aturan baku (pakem) gerak yang halus serta pementasan cerita Ramayana dan Mahabharata',
+          'C. Penggunaan syair shalawat berbahasa Arab sebagai iringan utama',
+          'D. Larangan penggunaan tata busana dan tata rias pada penari'
+        ],
+        ans: 1,
+        exp: 'Pada masa Hindu-Buddha, tari berkembang di istana dengan standar estetika tinggi (pakem) dan mengangkat kisah wiracarita Ramayana serta Mahabharata.'
+      },
+      {
+        no: 20, bab: 'Seni Tari',
+        q: 'Pada masa penyebaran agama Islam di Nusantara, seni tari dimanfaatkan oleh para wali dan ulama sebagai media ....',
+        opts: [
+          'A. Ritual pemujaan berhala di candi',
+          'B. Dakwah/syiar ajaran Islam serta syukur keagamaan yang diiringi syair nasihat',
+          'C. Upacara perang antarkerajaan',
+          'D. Hiburan pesta malam di istana Eropa'
+        ],
+        ans: 1,
+        exp: 'Pada masa Indonesia-Islam, tari berakulturasi dengan nilai Islami dan digunakan sebagai media dakwah serta syiar agama dengan syair pujian kepada Tuhan.'
+      },
+      {
+        no: 21, bab: 'Seni Tari',
+        q: 'Berikut ini yang merupakan contoh karya tari tradisional Indonesia yang berkembang kuat pada masa kebudayaan Islam adalah ....',
+        opts: [
+          'A. Tari Saman dan Tari Zapin',
+          'B. Tari Kecak dan Tari Sanghyang',
+          'C. Sendratari Ramayana',
+          'D. Tari Hudoq Prasejarah'
+        ],
+        ans: 0,
+        exp: 'Tari Saman (Aceh) dan Tari Zapin (Melayu) adalah contoh tari bernuansa Islami yang syairnya sarat pesan dakwah dan shalawat.'
+      },
+      {
+        no: 22, bab: 'Seni Tari',
+        q: 'Perkembangan seni tari pada zaman pasca kemerdekaan Indonesia ditandai dengan munculnya banyak karya tari bertema semangat perjuangan serta lahirnya ....',
+        opts: [
+          'A. Tari kreasi baru yang bebas berinovasi memadukan gerak tradisi dan modern',
+          'B. Tarian ritual berburu hewan di dalam gua',
+          'C. Pembatasan tari hanya untuk keluarga bangsawan keraton saja',
+          'D. Penghapusan seluruh tarian daerah di Indonesia'
+        ],
+        ans: 0,
+        exp: 'Pasca kemerdekaan, seniman tari bebas berkreasi menciptakan tari bertema perjuangan, tari kreasi baru, serta seni pertunjukan untuk masyarakat luas.'
+      },
+      {
+        no: 23, bab: 'Seni Tari',
+        q: 'Tari Saman dari Aceh menampilkan gerakan menepuk dada dan tangan secara serempak dalam kecepatan tinggi oleh puluhan penari. Nilai luhur utama yang tercermin dalam gerak tari tersebut adalah ....',
+        opts: [
+          'A. Sikap individualis dan persaingan antarpenari',
+          'B. Nilai sosial kebersamaan, kekompakan, dan kerja sama tim yang harmonis',
+          'C. Kesombongan dan kemewahan materi',
+          'D. Ketidakteraturan dalam mengikuti irama'
+        ],
+        ans: 1,
+        exp: 'Gerakan serempak pada Tari Saman mencerminkan nilai sosial berupa kekompakan, persatuan, dan keselarasan dalam kebersamaan.'
+      },
+      {
+        no: 24, bab: 'Seni Tari',
+        q: 'Dalam seni tari, terdapat tiga unsur utama yang tidak dapat dipisahkan (Tri Wiraga), yaitu Wiraga, Wirama, dan Wirasa. Pengertian dari unsur Wirasa adalah ....',
+        opts: [
+          'A. Kemampuan penari menghafal urutan gerak fisik secara lincah',
+          'B. Ketepatan gerak penari mengikuti tempo musik pengiring',
+          'C. Kemampuan penari menghayati dan mengekspresikan jiwa/karakter tarian melalui mimik wajah dan gerak',
+          'D. Keindahan kostum dan tata lampu panggung'
+        ],
+        ans: 2,
+        exp: 'Wirasa adalah penghayatan dan penjiwaan perasaan/ekspresi penari sehingga makna tarian dapat dirasakan oleh penonton.'
+      },
+      {
+        no: 25, bab: 'Seni Tari',
+        q: 'Ketika penari melakukan gerakan melompat tinggi ke udara atau berdiri berjinjit dengan kedua tangan terangkat ke atas, penari tersebut sedang menerapkan ....',
+        opts: [
+          'A. Level Rendah',
+          'B. Level Sedang',
+          'C. Level Tinggi',
+          'D. Desain Lantai Melingkar'
+        ],
+        ans: 2,
+        exp: 'Level tinggi dicapai saat penari melakukan gerak melompat, melayang, atau berdiri jinjit setinggi mungkin dari permukaan lantai.'
+      }
+    ];
+
+    // --- BAGIAN B: MENJODOHKAN (NO 26 - 35) ---
+    const matchingQuestions = [
+      { no: 26, bab: 'Seni Rupa', prompt: 'Teknik menggambar menggunakan sapuan cat air yang diencerkan dengan banyak air sehingga menghasilkan warna tipis dan transparan.', ans: 'Aquarel' },
+      { no: 27, bab: 'Seni Rupa', prompt: 'Motif ragam hias organis yang mengambil objek hewan seperti burung, kupu-kupu, atau ikan sebagai sumber inspirasi.', ans: 'Motif Fauna' },
+      { no: 28, bab: 'Seni Rupa', prompt: 'Motif ragam hias organis yang terinspirasi dari keindahan tumbuh-tumbuhan, bunga, dan sulur dedaunan.', ans: 'Motif Flora' },
+      { no: 29, bab: 'Seni Rupa', prompt: 'Motif ragam hias yang menggunakan objek bentuk tubuh atau wajah manusia yang digayakan (stilasi).', ans: 'Motif Figuratif' },
+      { no: 30, bab: 'Seni Musik', prompt: 'Register atau wilayah suara terendah pada jenis suara wanita dewasa.', ans: 'Alto' },
+      { no: 31, bab: 'Seni Musik', prompt: 'Aturan pemenggalan kalimat lagu yang tepat sesuai tarikan napas dan makna syair agar tidak mengubah arti lagu.', ans: 'Phrasering' },
+      { no: 32, bab: 'Seni Musik', prompt: 'Teknik memainkan rangkaian nada pada pianika secara bersambung, halus, dan mengalir tanpa terputus.', ans: 'Legato' },
+      { no: 33, bab: 'Seni Tari', prompt: 'Ciri tari tradisional yang tumbuh di lingkungan istana dengan aturan gerak baku (pakem), busana mewah, dan nilai filosofis tinggi.', ans: 'Tari Klasik (Keraton)' },
+      { no: 34, bab: 'Seni Tari', prompt: 'Fungsi tari yang diselenggarakan sebagai sarana upacara adat keagamaan, meminta hujan, atau penghormatan leluhur.', ans: 'Tari Upacara (Ritual)' },
+      { no: 35, bab: 'Seni Tari', prompt: 'Ragam dasar gerak kaki tari tradisional berupa berjalan atau berlari-lari kecil dengan langkah cepat sambil berjinjit.', ans: 'Srisig' }
+    ];
+
+    const matchingOptionsPool = [
+      'Aquarel', 'Motif Fauna', 'Motif Flora', 'Motif Figuratif',
+      'Alto', 'Phrasering', 'Legato', 'Tari Klasik (Keraton)',
+      'Tari Upacara (Ritual)', 'Srisig'
+    ];
+
+    // --- BAGIAN C: URAIAN (NO 36 - 40) ---
+    const essayQuestions = [
+      {
+        no: 36, bab: 'Seni Rupa',
+        q: 'Jelaskan 3 (tiga) manfaat utama membuat desain terlebih dahulu sebelum mewujudkan sebuah karya seni rupa atau produk kerajinan!',
+        key: '1) Meningkatkan nilai estetika (keindahan visual dan komposisi warna/bentuk); 2) Menjamin fungsi dan ergonomi (benda nyaman, aman, dan tepat guna); 3) Menghemat bahan, waktu, dan biaya karena meminimalkan kesalahan selama proses pembuatan.'
+      },
+      {
+        no: 37, bab: 'Seni Rupa',
+        q: 'Sebutkan dan jelaskan 3 (tiga) contoh aplikasi pola ragam hias geometris pada benda-benda pakai yang sering kamu temui dalam kehidupan sehari-hari!',
+        key: '1) Kain Batik & Tenun (misalnya motif Kawung, Parang, dan Tumpal pada kain pakaian/jarik); 2) Ukiran Kayu (motif pilin dan meander pada daun pintu, kusen, atau meja kursi); 3) Anyaman Bambu/Rotan (pola silang geometris pada tampah, bakul, dan tas anyam) atau Keramik/Gerabah.'
+      },
+      {
+        no: 38, bab: 'Seni Musik',
+        q: 'Jelaskan perbedaan cara memainkan teknik Staccato dan teknik Legato pada alat musik pianika, serta sebutkan 3 (tiga) unsur pembentuk lagu!',
+        key: 'Perbedaan teknik: Staccato dimainkan dengan menekan tuts secara singkat dan segera melepasnya sehingga nada terdengar pendek serta terputus-putus (simbol titik); sedangkan Legato dimainkan dengan menyambung tekanan antar-tuts secara halus tanpa jeda terputus (simbol garis lengkung). Unsur pembentuk lagu: Melodi, Ritme/Irama, Harmoni, Birama, dan Dinamika.'
+      },
+      {
+        no: 39, bab: 'Seni Tari',
+        q: 'Analisislah fungsi tari dalam sajian wisata serta sebutkan 3 (tiga) ciri penyajian tari yang dikemas khusus untuk pertunjukan wisata!',
+        key: 'Fungsi: Sebagai daya tarik pariwisata, sarana memperkenalkan budaya daerah kepada wisatawan, serta meningkatkan perekonomian seniman lokal. Ciri penyajian: 1) Durasi pertunjukan dipadatkan/lebih singkat dari versi ritual aslinya; 2) Gerak dikemas lebih variatif, dinamis, dan atraktif; 3) Tata rias dan kostum dibuat meriah namun tetap mempertahankan ciri khas tradisi daerah asal.'
+      },
+      {
+        no: 40, bab: 'Seni Tari',
+        q: 'Sebutkan dan jelaskan cara melakukan 3 (tiga) ragam dasar gerak tangan dalam tari tradisional Indonesia!',
+        key: '1) Ngruji/Ngrayung: ibu jari ditekuk menempel pada telapak tangan sedangkan keempat jari lainnya berdiri tegak merapat; 2) Nyempurit: ujung ibu jari bertemu ujung jari telunjuk membentuk lingkaran kecil sementara tiga jari lainnya melengkung; 3) Ukel: memutar pergelangan tangan ke arah dalam maupun luar secara luwes (atau Kebyak/Kebyok: mengibaskan selendang/sampur menggunakan pergelangan tangan).'
+      }
+    ];
+
+    // =========================================================================
+    // 4. RENDERING SOAL & LOGIKA INTERAKTIF UJIAN
+    // =========================================================================
+    let userPgAnswers = {};
+    let userMatchAnswers = {};
+    let userEssayAnswers = {};
+    let isExamSubmitted = false;
+
+    function renderExam() {
+      // 1. Peta Navigasi Nomor 1 - 40
+      const navGrid = document.getElementById('question-nav-grid');
+      let navHtml = '';
+      for (let i = 1; i <= 40; i++) {
+        navHtml += `<a href="#soal-${i}" id="nav-box-${i}" class="h-8 rounded-lg border border-slate-200 bg-slate-50 hover:bg-amber-100 text-xs font-bold text-slate-700 flex items-center justify-center transition">${i}</a>`;
+      }
+      navGrid.innerHTML = navHtml;
+
+      // 2. Render PG (1 - 25)
+      const pgContainer = document.getElementById('pg-container');
+      pgContainer.innerHTML = pgQuestions.map((item) => {
+        const badgeColor = item.bab === 'Seni Rupa' ? 'bg-rupa-light text-rupa-dark border-rupa-soft'
+                         : item.bab === 'Seni Musik' ? 'bg-musik-light text-musik-dark border-musik-soft'
+                         : 'bg-tari-light text-tari-dark border-tari-soft';
+        return `
+          <div id="soal-${item.no}" class="scroll-mt-28 bg-white rounded-3xl border border-slate-200 p-4 sm:p-6 shadow-2xs transition">
+            <div class="flex items-center justify-between gap-2 mb-2.5">
+              <span class="inline-flex items-center justify-center w-8 h-8 rounded-xl bg-slate-900 text-white font-display font-bold text-sm">${item.no}</span>
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-bold border ${badgeColor}">${item.bab}</span>
+            </div>
+            <p class="text-sm sm:text-base font-semibold text-slate-800 leading-relaxed">${item.q}</p>
+            <div class="mt-3.5 space-y-2">
+              ${item.opts.map((opt, idx) => `
+                <label id="pg-${item.no}-opt-${idx}" onclick="selectPg(${item.no}, ${idx})"
+                  class="flex items-start gap-3 p-3 rounded-2xl border border-slate-200 hover:bg-slate-50 cursor-pointer transition text-xs sm:text-sm text-slate-700">
+                  <input type="radio" name="pg_${item.no}" class="mt-0.5 accent-sky-600" />
+                  <span>${opt}</span>
+                </label>
+              `).join('')}
+            </div>
+            <div id="exp-pg-${item.no}" class="hidden mt-3 p-3.5 rounded-2xl bg-emerald-50 border border-emerald-200 text-xs sm:text-sm text-emerald-900">
+              <strong>Pembahasan:</strong> ${item.exp}
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      // 3. Render Menjodohkan (26 - 35)
+      const shuffledPool = [...matchingOptionsPool].sort(() => Math.random() - 0.5);
+      const matchContainer = document.getElementById('matching-container');
+      matchContainer.innerHTML = matchingQuestions.map((item) => {
+        const badgeColor = item.bab === 'Seni Rupa' ? 'text-rupa-dark bg-rupa-light'
+                         : item.bab === 'Seni Musik' ? 'text-musik-dark bg-musik-light'
+                         : 'text-tari-dark bg-tari-light';
+        return `
+          <div id="soal-${item.no}" class="scroll-mt-28 p-3.5 sm:p-4 rounded-2xl bg-slate-50/70 border border-slate-200 flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+            <div class="flex items-start gap-3 flex-1">
+              <span class="w-7 h-7 rounded-lg bg-musik-main text-white font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">${item.no}</span>
+              <div>
+                <span class="inline-block px-2 py-0.5 rounded text-[10px] font-bold ${badgeColor} mb-1">${item.bab}</span>
+                <p class="text-xs sm:text-sm text-slate-800 font-medium">${item.prompt}</p>
+                <p id="exp-match-${item.no}" class="hidden text-xs font-bold text-emerald-700 mt-1.5">✓ Kunci Jawaban: ${item.ans}</p>
+              </div>
+            </div>
+            <div class="w-full lg:w-64 shrink-0">
+              <select id="match-select-${item.no}" onchange="selectMatch(${item.no}, this.value)"
+                class="w-full px-3 py-2.5 rounded-xl bg-white border border-slate-300 text-xs sm:text-sm font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-musik-main">
+                <option value="">-- Pilih Pasangan Jawaban --</option>
+                ${shuffledPool.map(opt => `<option value="${opt}">${opt}</option>`).join('')}
+              </select>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      // 4. Render Uraian (36 - 40)
+      const essayContainer = document.getElementById('essay-container');
+      essayContainer.innerHTML = essayQuestions.map((item) => {
+        const badgeColor = item.bab === 'Seni Rupa' ? 'bg-rupa-light text-rupa-dark border-rupa-soft'
+                         : item.bab === 'Seni Musik' ? 'bg-musik-light text-musik-dark border-musik-soft'
+                         : 'bg-tari-light text-tari-dark border-tari-soft';
+        return `
+          <div id="soal-${item.no}" class="scroll-mt-28 bg-white rounded-3xl border border-slate-200 p-4 sm:p-6 shadow-2xs">
+            <div class="flex items-center justify-between gap-2 mb-2.5">
+              <span class="inline-flex items-center justify-center w-8 h-8 rounded-xl bg-tari-main text-white font-display font-bold text-sm">${item.no}</span>
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-bold border ${badgeColor}">${item.bab}</span>
+            </div>
+            <p class="text-sm sm:text-base font-semibold text-slate-800 leading-relaxed">${item.q}</p>
+            <textarea id="essay-input-${item.no}" oninput="inputEssay(${item.no}, this.value)" rows="3"
+              placeholder="Tuliskan jawaban uraian kamu di sini sebagai latihan..."
+              class="w-full mt-3 p-3.5 rounded-2xl bg-slate-50 border border-slate-200 text-xs sm:text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-tari-main focus:bg-white transition"></textarea>
+            <div class="mt-2 flex justify-end">
+              <button onclick="toggleEssayKey(${item.no})" class="text-xs font-bold text-tari-dark hover:underline">
+                👁️ Lihat / Sembunyikan Pedoman Jawaban
+              </button>
+            </div>
+            <div id="exp-essay-${item.no}" class="hidden mt-2.5 p-3.5 rounded-2xl bg-purple-50 border border-purple-200 text-xs sm:text-sm text-purple-950">
+              <strong>Pedoman Jawaban &amp; Rubrik:</strong> ${item.key}
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function selectPg(no, optIdx) {
+      if (isExamSubmitted) return;
+      userPgAnswers[no] = optIdx;
+      for (let i = 0; i < 4; i++) {
+        const el = document.getElementById(`pg-${no}-opt-${i}`);
+        if (i === optIdx) {
+          el.className = 'flex items-start gap-3 p-3 rounded-2xl border-2 border-musik-main bg-sky-50 cursor-pointer transition text-xs sm:text-sm font-semibold text-slate-900';
+        } else {
+          el.className = 'flex items-start gap-3 p-3 rounded-2xl border border-slate-200 hover:bg-slate-50 cursor-pointer transition text-xs sm:text-sm text-slate-700';
+        }
+      }
+      updateProgress();
+    }
+
+    function selectMatch(no, val) {
+      if (val) {
+        userMatchAnswers[no] = val;
+      } else {
+        delete userMatchAnswers[no];
+      }
+      updateProgress();
+    }
+
+    function inputEssay(no, val) {
+      if (val.trim().length > 0) {
+        userEssayAnswers[no] = val.trim();
+      } else {
+        delete userEssayAnswers[no];
+      }
+      updateProgress();
+    }
+
+    function toggleEssayKey(no) {
+      const el = document.getElementById(`exp-essay-${no}`);
+      el.classList.toggle('hidden');
+    }
+
+    function updateProgress() {
+      let count = 0;
+      for (let i = 1; i <= 40; i++) {
+        const navBox = document.getElementById(`nav-box-${i}`);
+        const answered = (i <= 25 && userPgAnswers[i] !== undefined)
+                      || (i >= 26 && i <= 35 && userMatchAnswers[i])
+                      || (i >= 36 && userEssayAnswers[i]);
+        if (answered) {
+          count++;
+          if (!isExamSubmitted) {
+            navBox.className = 'h-8 rounded-lg border border-musik-main bg-musik-main text-xs font-bold text-white flex items-center justify-center transition';
+          }
+        } else if (!isExamSubmitted) {
+          navBox.className = 'h-8 rounded-lg border border-slate-200 bg-slate-50 hover:bg-amber-100 text-xs font-bold text-slate-700 flex items-center justify-center transition';
+        }
+      }
+      document.getElementById('answered-count').textContent = count;
+      document.getElementById('progress-bar').style.width = `${(count / 40) * 100}%`;
+    }
+
+    function submitExam() {
+      isExamSubmitted = true;
+      let correctPg = 0;
+      let correctMatch = 0;
+      let filledEssay = 0;
+
+      // Koreksi PG (Bobot masing-masing 2 poin -> maks 50 poin)
+      pgQuestions.forEach((item) => {
+        const chosen = userPgAnswers[item.no];
+        const navBox = document.getElementById(`nav-box-${item.no}`);
+        document.getElementById(`exp-pg-${item.no}`).classList.remove('hidden');
+
+        if (chosen === item.ans) {
+          correctPg++;
+          navBox.className = 'h-8 rounded-lg bg-emerald-500 text-white text-xs font-bold flex items-center justify-center';
+        } else {
+          navBox.className = 'h-8 rounded-lg bg-rose-500 text-white text-xs font-bold flex items-center justify-center';
+        }
+
+        for (let i = 0; i < 4; i++) {
+          const optEl = document.getElementById(`pg-${item.no}-opt-${i}`);
+          if (i === item.ans) {
+            optEl.className = 'flex items-start gap-3 p-3 rounded-2xl border-2 border-emerald-500 bg-emerald-50 text-xs sm:text-sm font-bold text-emerald-950';
+          } else if (i === chosen && chosen !== item.ans) {
+            optEl.className = 'flex items-start gap-3 p-3 rounded-2xl border-2 border-rose-400 bg-rose-50 text-xs sm:text-sm text-rose-900 line-through';
+          }
+        }
+      });
+
+      // Koreksi Menjodohkan (Bobot masing-masing 2.5 poin -> maks 25 poin)
+      matchingQuestions.forEach((item) => {
+        const chosen = userMatchAnswers[item.no];
+        const selectEl = document.getElementById(`match-select-${item.no}`);
+        const navBox = document.getElementById(`nav-box-${item.no}`);
+        document.getElementById(`exp-match-${item.no}`).classList.remove('hidden');
+        selectEl.disabled = true;
+
+        if (chosen === item.ans) {
+          correctMatch++;
+          selectEl.className = 'w-full px-3 py-2.5 rounded-xl bg-emerald-50 border-2 border-emerald-500 text-xs sm:text-sm font-bold text-emerald-900';
+          navBox.className = 'h-8 rounded-lg bg-emerald-500 text-white text-xs font-bold flex items-center justify-center';
+        } else {
+          selectEl.className = 'w-full px-3 py-2.5 rounded-xl bg-rose-50 border-2 border-rose-400 text-xs sm:text-sm font-bold text-rose-900';
+          navBox.className = 'h-8 rounded-lg bg-rose-500 text-white text-xs font-bold flex items-center justify-center';
+        }
+      });
+
+      // Uraian (Bobot masing-masing 5 poin jika dijawab mandiri -> maks 25 poin)
+      essayQuestions.forEach((item) => {
+        document.getElementById(`exp-essay-${item.no}`).classList.remove('hidden');
+        const navBox = document.getElementById(`nav-box-${item.no}`);
+        if (userEssayAnswers[item.no] && userEssayAnswers[item.no].length >= 10) {
+          filledEssay++;
+          navBox.className = 'h-8 rounded-lg bg-purple-600 text-white text-xs font-bold flex items-center justify-center';
+        }
+      });
+
+      const totalScore = Math.round((correctPg * 2) + (correctMatch * 2.5) + (filledEssay * 5));
+      const banner = document.getElementById('score-banner');
+      banner.classList.remove('hidden');
+      document.getElementById('final-score').textContent = totalScore;
+      document.getElementById('obj-score-detail').textContent = `${correctPg + correctMatch} / 35 Benar`;
+      document.getElementById('score-summary').textContent =
+        `Rincian: Pilihan Ganda benar ${correctPg}/25, Menjodohkan benar ${correctMatch}/10, dan Uraian terjawab ${filledEssay}/5. Gulir ke bawah untuk membaca seluruh pembahasan!`;
+
+      const kkmEl = document.getElementById('kkm-status');
+      if (totalScore >= 75) {
+        kkmEl.textContent = 'MELAMPAUI KKM 🎉';
+        kkmEl.className = 'text-base font-bold text-emerald-600';
+      } else {
+        kkmEl.textContent = 'PERLU LATIHAN LAGI';
+        kkmEl.className = 'text-base font-bold text-amber-600';
+      }
+
+      openModal(
+        totalScore >= 75 ? 'Hebat! Nilai Kamu Sangat Baik!' : 'Tetap Semangat Belajar!',
+        `Skor simulasi ASAS Seni Budaya kamu adalah ${totalScore} dari 100. Seluruh kunci jawaban dan pembahasan telah dibuka di bawah setiap soal.`
+      );
+      banner.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    function resetExam() {
+      isExamSubmitted = false;
+      userPgAnswers = {};
+      userMatchAnswers = {};
+      userEssayAnswers = {};
+      document.getElementById('score-banner').classList.add('hidden');
+      renderExam();
+      updateProgress();
+      secondsLeft = 90 * 60;
+    }
+
+    // =========================================================================
+    // 5. NAVIGASI TAB, FILTER MATERI, TIMER & MODAL
+    // =========================================================================
+    function switchMainTab(tabName) {
+      ['rangkuman', 'studio', 'latihan'].forEach((name) => {
+        const view = document.getElementById(`view-${name}`);
+        const btn = document.getElementById(`tab-btn-${name}`);
+        if (name === tabName) {
+          view.classList.remove('hidden');
+          btn.className = 'main-tab-btn flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-sm font-bold transition-all bg-slate-900 text-white shadow-sm';
+        } else {
+          view.classList.add('hidden');
+          btn.className = 'main-tab-btn flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-sm font-bold transition-all bg-white text-slate-700 hover:bg-amber-50 border border-slate-200';
+        }
+      });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function filterMateri(bab) {
+      document.querySelectorAll('.filter-materi-btn').forEach((btn) => {
+        const isSelected = btn.getAttribute('data-filter') === bab;
+        if (isSelected) {
+          btn.classList.add('ring-2', 'ring-offset-1', 'ring-slate-800');
+        } else {
+          btn.classList.remove('ring-2', 'ring-offset-1', 'ring-slate-800');
+        }
+      });
+
+      document.querySelectorAll('.materi-section').forEach((sec) => {
+        if (bab === 'all' || sec.getAttribute('data-bab') === bab) {
+          sec.classList.remove('hidden');
+        } else {
+          sec.classList.add('hidden');
+        }
+      });
+    }
+
+    function searchMateri() {
+      const q = document.getElementById('searchMateriInput').value.toLowerCase().trim();
+      document.querySelectorAll('.materi-section').forEach((sec) => sec.classList.remove('hidden'));
+      document.querySelectorAll('.materi-card').forEach((card) => {
+        if (!q || card.textContent.toLowerCase().includes(q)) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+
+    // Timer Ujian 90 Menit
+    let secondsLeft = 90 * 60;
+    setInterval(() => {
+      const viewLatihan = document.getElementById('view-latihan');
+      if (viewLatihan.classList.contains('hidden') || isExamSubmitted) return;
+      if (secondsLeft > 0) {
+        secondsLeft--;
+        const mins = String(Math.floor(secondsLeft / 60)).padStart(2, '0');
+        const secs = String(secondsLeft % 60).padStart(2, '0');
+        document.getElementById('exam-timer').textContent = `${mins}:${secs}`;
+      }
+    }, 1000);
+
+    function openModal(title, body) {
+      document.getElementById('modal-title').textContent = title;
+      document.getElementById('modal-body').textContent = body;
+      const modal = document.getElementById('custom-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeModal() {
+      const modal = document.getElementById('custom-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // Inisialisasi awal
+    window.addEventListener('DOMContentLoaded', () => {
+      renderFlashcards();
+      renderExam();
+    });
+  </script>
+</body>
+</html>
